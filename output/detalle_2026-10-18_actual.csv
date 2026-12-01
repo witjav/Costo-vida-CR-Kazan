@@ -1,0 +1,411 @@
+﻿tienda,pais,id,producto_canasta,categoria,unidad,nombre_tienda,moneda,precio_empaque,precio_regular,cantidad_empaque,precio_unit_local,precio_unit_usd,elegido,atipico,url
+maxipali,CR,arroz,Arroz blanco,Abarrotes,kg,Arroz Indiana 80% Grano Entero - 1800 g,CRC,500.0,1450.0,1.8,277.78,0.6115,True,False,https://www.maxipali.co.cr/arroz-indiana-80-grano-entero-1800-g/p
+maxipali,CR,arroz,Arroz blanco,Abarrotes,kg,Arroz Indiana 80% grano entero - 12 kg,CRC,4000.0,9350.0,12.0,333.33,0.7338,False,False,https://www.maxipali.co.cr/arroz-indiana-saco-80-12000gr/p
+maxipali,CR,arroz,Arroz blanco,Abarrotes,kg,Arroz Sabemas Semi Entero 80% Grano Entero - 5000 g,CRC,2210.0,3750.0,5.0,442.0,0.9731,False,False,https://www.maxipali.co.cr/arroz-sabemas-semi-entero-80-grano-entero-5000-g/p
+maxipali,CR,arroz,Arroz blanco,Abarrotes,kg,Arroz Sabemas 80% grano entero - 1800 g,CRC,870.0,1050.0,1.8,483.33,1.0641,False,False,https://www.maxipali.co.cr/arroz-sabemas-80-grano-entero-1800-g/p
+maxipali,CR,arroz,Arroz blanco,Abarrotes,kg,Arroz blanco Sabemas 91% grano entero - 1.5 kg,CRC,730.0,1000.0,1.5,486.67,1.0714,False,False,https://www.maxipali.co.cr/arroz-blanco-sabemas-91-grano-entero-1-5-kg/p
+maxipali,CR,arroz,Arroz blanco,Abarrotes,kg,Arroz Indiana 91% grano entero - 8000 g,CRC,4100.0,4100.0,8.0,512.5,1.1283,False,False,https://www.maxipali.co.cr/arroz-indiana-91-grano-entero-8000-g/p
+maxipali,CR,arroz,Arroz blanco,Abarrotes,kg,Arroz Sabemas 99% grano entero - 4000 g,CRC,2060.0,3470.0,4.0,515.0,1.1338,False,False,https://www.maxipali.co.cr/arroz-sabemas-99-grano-entero-4000-g/p
+maxipali,CR,arroz,Arroz blanco,Abarrotes,kg,Arroz Indiana 99.9 4000 g,CRC,2550.0,2550.0,4.0,637.5,1.4035,False,False,https://www.maxipali.co.cr/arroz-indiana-999-4000-g-8835-6-2/p
+magnit,RU,arroz,Arroz blanco,Abarrotes,kg,Рис Круглый Фасованный 800г,RUB,34.89,34.89,0.8,43.61,0.5241,True,False,https://magnit.ru/product/3152910003
+magnit,RU,arroz,Arroz blanco,Abarrotes,kg,Рис длиннозерный 800г,RUB,49.99,49.99,0.8,62.49,0.751,False,False,https://magnit.ru/product/3152910005
+magnit,RU,arroz,Arroz blanco,Abarrotes,kg,Рис Семейные секреты/Магнит шлифованный круглозерный 800г,RUB,99.99,115.99,0.8,124.99,1.5021,False,False,https://magnit.ru/product/1000303412
+magnit,RU,arroz,Arroz blanco,Abarrotes,kg,Рис Makfa круглозерный шлифованный 800г,RUB,119.99,119.99,0.8,149.99,1.8026,False,False,https://magnit.ru/product/1000241503
+magnit,RU,arroz,Arroz blanco,Abarrotes,kg,Рис Националь Бальдо среднезерный 800г,RUB,129.99,159.99,0.8,162.49,1.9528,False,False,https://magnit.ru/product/1000240820
+magnit,RU,arroz,Arroz blanco,Abarrotes,kg,Рис Националь Золотистый длиннозерный 900г,RUB,149.99,189.99,0.9,166.66,2.0029,False,False,https://magnit.ru/product/3157710001
+maxipali,CR,frijol,Frijoles (secos),Abarrotes,kg,Frijol rojo Los Productos de mamá 3 pack - 2400 g,CRC,2000.0,4650.0,2.4,833.33,1.8346,True,False,https://www.maxipali.co.cr/frijol-producto-mama-rojo-unidades-800gr-4/p
+maxipali,CR,frijol,Frijoles (secos),Abarrotes,kg,Frijoles Ducal Rojos Enteros Sin Preservantes - 1820 g,CRC,1550.0,1860.0,1.82,851.65,1.8749,False,False,https://www.maxipali.co.cr/ducal-frijol-entero-olla-rojo-1820gr-4/p
+maxipali,CR,frijol,Frijoles (secos),Abarrotes,kg,Frijoles Ducal negros enteros - 1820 g,CRC,1600.0,1600.0,1.82,879.12,1.9354,False,False,https://www.maxipali.co.cr/frijoles-ducal-negros-enteros-1820-g-7/p
+maxipali,CR,frijol,Frijoles (secos),Abarrotes,kg,Frijol negro Suli - 700 g,CRC,680.0,680.0,0.7,971.43,2.1386,False,False,https://www.maxipali.co.cr/frijol-suli-negro-buena-fuente-de-fibra-segunda-calidad-700-g-8/p
+maxipali,CR,frijol,Frijoles (secos),Abarrotes,kg,Frijol Suli Rojo - 700 g,CRC,800.0,800.0,0.7,1142.86,2.516,False,False,https://www.maxipali.co.cr/frijol-suli-rojo-700-g-7/p
+maxipali,CR,frijol,Frijoles (secos),Abarrotes,kg,Frijol Suli entero negro - 3000 g,CRC,3500.0,3500.0,3.0,1166.67,2.5684,False,False,https://www.maxipali.co.cr/frijol-suli-entero-negro-3000-g-6/p
+maxipali,CR,frijol,Frijoles (secos),Abarrotes,kg,Frijol negro indiana primera calidad empacados - 800 g,CRC,1000.0,1000.0,0.8,1250.0,2.7519,False,False,https://www.maxipali.co.cr/frijol-negro-indiana-primera-calidad-empacados-800-g-8-5-7-2-4/p
+magnit,RU,frijol,Frijoles (secos),Abarrotes,kg,Фасоль Моя цена белая 360г,RUB,67.99,67.99,0.36,188.86,2.2697,True,False,https://magnit.ru/product/1000255621
+magnit,RU,frijol,Frijoles (secos),Abarrotes,kg,Фасоль Магнит продовольственная 500г,RUB,99.99,145.99,0.5,199.98,2.4034,False,False,https://magnit.ru/product/1000406286
+magnit,RU,frijol,Frijoles (secos),Abarrotes,kg,Фасоль Магнит белая 400г,RUB,94.99,125.99,0.4,237.47,2.854,False,False,https://magnit.ru/product/1000189505
+maxipali,CR,azucar,Azúcar blanca,Abarrotes,kg,Azúcar Blanca Sabemas - 2000g,CRC,1320.0,1320.0,2.0,660.0,1.453,True,False,https://www.maxipali.co.cr/azucar-blanca-sabemas-2000gr-4/p
+maxipali,CR,azucar,Azúcar blanca,Abarrotes,kg,Azúcar Doña María -2kg,CRC,1400.0,1400.0,2.0,700.0,1.5411,False,False,https://www.maxipali.co.cr/azucar-dona-maria-regular-blanca-2000gr/p
+maxipali,CR,azucar,Azúcar blanca,Abarrotes,kg,Azúcar Doña María Regular Blanca - 5 kg,CRC,3500.0,3500.0,5.0,700.0,1.5411,False,False,https://www.maxipali.co.cr/azucar-dona-maria-regular-blanca-5000gr-4/p
+maxipali,CR,azucar,Azúcar blanca,Abarrotes,kg,Azúcar Doña María Blanco Plantación - 1 kg,CRC,720.0,720.0,1.0,720.0,1.5851,False,False,https://www.maxipali.co.cr/azucar-dona-maria-regular-blanca-1-kg/p
+maxipali,CR,azucar,Azúcar blanca,Abarrotes,kg,Azúcar blanco Doña María especial - 2000 g,CRC,1530.0,1530.0,2.0,765.0,1.6842,False,False,https://www.maxipali.co.cr/azucar-dona-maria-especial-2000gr-4/p
+maxipali,CR,azucar,Azúcar blanca,Abarrotes,kg,Azúcar Doña María Molida - 500g,CRC,660.0,660.0,0.5,1320.0,2.906,False,False,https://www.maxipali.co.cr/azucar-dona-maria-molida-500gr/p
+magnit,RU,azucar,Azúcar blanca,Abarrotes,kg,Сахар-песок белый 5кг,RUB,418.29,418.29,5.0,83.66,1.0054,True,False,https://magnit.ru/product/1670400001
+magnit,RU,azucar,Azúcar blanca,Abarrotes,kg,Сахар-песок белый кристаллический 1кг,RUB,84.99,84.99,1.0,84.99,1.0214,False,False,https://magnit.ru/product/3133780401
+magnit,RU,azucar,Azúcar blanca,Abarrotes,kg,Сахар-песок Naturiqa белый 1кг,RUB,99.99,99.99,1.0,99.99,1.2017,False,False,https://magnit.ru/product/1000562435
+maxipali,CR,sal,Sal de mesa,Abarrotes,kg,Sal Molida Suli Bolsa - 500 g,CRC,130.0,200.0,0.5,260.0,0.5724,True,False,https://www.maxipali.co.cr/sal-molida-suli-bolsa-500-g-2/p
+maxipali,CR,sal,Sal de mesa,Abarrotes,kg,Sal Great Value Molida - 500 g,CRC,370.0,370.0,0.5,740.0,1.6291,False,False,https://www.maxipali.co.cr/sal-great-value-molida-500-g-3/p
+maxipali,CR,sal,Sal de mesa,Abarrotes,kg,Sal Sol refinada con yodo y fluor bolsa - 500 g,CRC,450.0,450.0,0.5,900.0,1.9814,False,False,https://www.maxipali.co.cr/sal-sol-refinada-yodada-bolsa-500gr/p
+maxipali,CR,sal,Sal de mesa,Abarrotes,kg,Sal marina Sal Sol frasco - 550 g,CRC,500.0,680.0,0.55,909.09,2.0014,False,False,https://www.maxipali.co.cr/sal-sol-marina-frasco-500-gr/p
+maxipali,CR,sal,Sal de mesa,Abarrotes,kg,Sal de alta pureza refisal bolsa - 500 g,CRC,480.0,480.0,0.5,960.0,2.1134,False,False,https://www.maxipali.co.cr/sal-de-alta-pureza-marca-refisal-500gr/p
+maxipali,CR,sal,Sal de mesa,Abarrotes,kg,Sal Marina Refisal Refisal - 550 g,CRC,560.0,560.0,0.55,1018.18,2.2415,False,False,https://www.maxipali.co.cr/sal-marina-refisal-refisal-550g-2/p
+magnit,RU,sal,Sal de mesa,Abarrotes,kg,Соль поваренная пищевая 1кг в ассортименте,RUB,13.29,13.29,1.0,13.29,0.1597,True,False,https://magnit.ru/product/3367460002
+magnit,RU,sal,Sal de mesa,Abarrotes,kg,Соль Экстра пищевая 1кг,RUB,26.99,26.99,1.0,26.99,0.3244,False,False,https://magnit.ru/product/3367460006
+magnit,RU,sal,Sal de mesa,Abarrotes,kg,Соль Илецкая высший сорт 1кг,RUB,35.99,35.99,1.0,35.99,0.4325,False,False,https://magnit.ru/product/1000561754
+magnit,RU,sal,Sal de mesa,Abarrotes,kg,Соль Экстра Пищевая йодированная 550г,RUB,99.99,99.99,0.55,181.8,2.1849,False,False,https://magnit.ru/product/1000150726
+maxipali,CR,harina,Harina de trigo,Abarrotes,kg,Harina Sabemas de trigo - 2500 g,CRC,1890.0,1890.0,2.5,756.0,1.6643,True,False,https://www.maxipali.co.cr/harina-sabemas-trigo-2500gr-4/p
+maxipali,CR,harina,Harina de trigo,Abarrotes,kg,Harina Los Productos De Mama trigo enriquecida - 1800 g,CRC,1400.0,2070.0,1.8,777.78,1.7123,False,False,https://www.maxipali.co.cr/harina-productos-mama-trigo-1800gr/p
+maxipali,CR,harina,Harina de trigo,Abarrotes,kg,Harina Gold Medal de trigo - 2500 g,CRC,1970.0,2300.0,2.5,788.0,1.7348,False,False,https://www.maxipali.co.cr/harina-gold-medal-trigo-2500gr-4/p
+maxipali,CR,harina,Harina de trigo,Abarrotes,kg,Harina De Trigo Haribericas 1000gr,CRC,860.0,860.0,1.0,860.0,1.8933,False,False,https://www.maxipali.co.cr/harina-de-trigo-haribericas-1000gr-3/p
+maxipali,CR,harina,Harina de trigo,Abarrotes,kg,Harina Sabemas de trigo en bolsa - 1000 g,CRC,890.0,890.0,1.0,890.0,1.9593,False,False,https://www.maxipali.co.cr/harina-sabemas-trigo-bolsa-1000gr-4/p
+maxipali,CR,harina,Harina de trigo,Abarrotes,kg,Harina Nacarina de trigo - 1000 g,CRC,900.0,1030.0,1.0,900.0,1.9814,False,False,https://www.maxipali.co.cr/harina-nacarina-trigo-1000gr-4/p
+magnit,RU,harina,Harina de trigo,Abarrotes,kg,Мука Пшеничная 2кг в ассортименте,RUB,54.99,54.99,2.0,27.5,0.3304,True,False,https://magnit.ru/product/1042229921
+magnit,RU,harina,Harina de trigo,Abarrotes,kg,Мука Царь пшеничная 2кг,RUB,94.99,94.99,2.0,47.49,0.5708,False,False,https://magnit.ru/product/1318300003
+magnit,RU,harina,Harina de trigo,Abarrotes,kg,Мука пшеничная Увелка 2кг,RUB,96.99,109.99,2.0,48.49,0.5828,False,False,https://magnit.ru/product/8000102699
+magnit,RU,harina,Harina de trigo,Abarrotes,kg,Мука пшеничная Увелка 1кг,RUB,52.99,59.99,1.0,52.99,0.6368,False,False,https://magnit.ru/product/8000102698
+magnit,RU,harina,Harina de trigo,Abarrotes,kg,Мука Makfa Пшеничная 2кг,RUB,124.99,124.99,2.0,62.49,0.7511,False,False,https://magnit.ru/product/9409611170
+magnit,RU,harina,Harina de trigo,Abarrotes,kg,Мука Makfa Пшеничная 1кг,RUB,79.99,79.99,1.0,79.99,0.9613,False,False,https://magnit.ru/product/1399600212
+maxipali,CR,aceite,Aceite vegetal,Abarrotes,L,Aceite de soya Ideal sin colesterol - 3000 ml,CRC,2500.0,5290.0,3.0,833.33,1.8346,True,False,https://www.maxipali.co.cr/aceite-ideal-soya-3000ml-4/p
+maxipali,CR,aceite,Aceite vegetal,Abarrotes,L,Aceite Ideal vegetal de soya - 1400 ml,CRC,1300.0,2650.0,1.4,928.57,2.0443,False,False,https://www.maxipali.co.cr/aceite-ideal-vegetal-de-soya-1400-ml-2/p
+maxipali,CR,aceite,Aceite vegetal,Abarrotes,L,Aceite De Semillas y Vegetal Suli Aceite Suli Vegetal 3000ml,CRC,2990.0,2990.0,3.0,996.67,2.1942,False,False,https://www.maxipali.co.cr/aceite-de-semillas-y-vegetal-suli-aceite-suli-vegetal-3000ml-4095-6-3/p
+maxipali,CR,aceite,Aceite vegetal,Abarrotes,L,Aceite Sabemas De Soya - 3000 ml,CRC,3000.0,3400.0,3.0,1000.0,2.2015,False,False,https://www.maxipali.co.cr/aceite-sabemas-de-soya-3000-ml-3-2/p
+maxipali,CR,aceite,Aceite vegetal,Abarrotes,L,Aceite De Semillas y Vegetal Suli Aceite Suli Vegetal 1500ml,CRC,1600.0,1600.0,1.5,1066.67,2.3483,False,False,https://www.maxipali.co.cr/aceite-de-semillas-y-vegetal-suli-aceite-suli-vegetal-1500ml-4851-6-8/p
+maxipali,CR,aceite,Aceite vegetal,Abarrotes,L,Aceite Suli Vegetal - 900 ml,CRC,980.0,1150.0,0.9,1088.89,2.3972,False,False,https://www.maxipali.co.cr/aceite-suli-vegetal-900-ml-4/p
+maxipali,CR,aceite,Aceite vegetal,Abarrotes,L,Aceite Clover Soya -900ml,CRC,1000.0,1320.0,0.9,1111.11,2.4461,False,False,https://www.maxipali.co.cr/aceite-marca-clover-soya-900ml/p
+magnit,RU,aceite,Aceite vegetal,Abarrotes,L,Масло подсолнечное 900мл,RUB,109.99,109.99,0.9,122.21,1.4687,True,False,https://magnit.ru/product/1000029331
+magnit,RU,aceite,Aceite vegetal,Abarrotes,L,Масло подсолнечное Благо рафинированное дезодорированное 1л,RUB,129.99,159.99,1.0,129.99,1.5622,False,False,https://magnit.ru/product/1000176577
+magnit,RU,aceite,Aceite vegetal,Abarrotes,L,Масло подсолнечное Золотая семечка рафинированное 1л,RUB,139.99,159.99,1.0,139.99,1.6824,False,False,https://magnit.ru/product/9639630174
+magnit,RU,aceite,Aceite vegetal,Abarrotes,L,Масло подсолнечное Слобода рафинированное 1л,RUB,144.99,144.99,1.0,144.99,1.7425,False,False,https://magnit.ru/product/2400010295
+magnit,RU,aceite,Aceite vegetal,Abarrotes,L,Масло подсолнечное Злато 1л,RUB,149.99,169.99,1.0,149.99,1.8026,False,False,https://magnit.ru/product/1719900001
+magnit,RU,aceite,Aceite vegetal,Abarrotes,L,Масло подсолнечное Олейна 1л,RUB,149.99,169.99,1.0,149.99,1.8026,False,False,https://magnit.ru/product/3020860002
+maxipali,CR,pasta,Pasta (espagueti),Abarrotes,kg,Pasta Granoro Spaghetti Ristora - 500gr,CRC,500.0,1500.0,0.5,1000.0,2.2015,True,False,https://www.maxipali.co.cr/pasta-granoro-spaghetti-ristora-500gr/p
+maxipali,CR,pasta,Pasta (espagueti),Abarrotes,kg,Pasta Suli Espagueti - 250 g,CRC,250.0,250.0,0.25,1000.0,2.2015,False,False,https://www.maxipali.co.cr/pasta-suli-espagueti-250-g-2-5-6-5-7-5/p
+maxipali,CR,pasta,Pasta (espagueti),Abarrotes,kg,Pasta L'Italiana espagueti 3 Pack - 600 g,CRC,820.0,820.0,0.6,1366.67,3.0087,False,False,https://www.maxipali.co.cr/pasta-l-italiana-espagueti-3-pack-600-g-1/p
+maxipali,CR,pasta,Pasta (espagueti),Abarrotes,kg,"Pasta Sabemas, espaguetti -500g",CRC,950.0,950.0,0.5,1900.0,4.1829,False,False,https://www.maxipali.co.cr/pasta-sabemas-espaguetti-500gr-4/p
+maxipali,CR,pasta,Pasta (espagueti),Abarrotes,kg,Pasta Spaghetti Nutregal Calcio 400 g,CRC,780.0,780.0,0.4,1950.0,4.2929,False,False,https://www.maxipali.co.cr/pasta-spaghetti-nutregal-calcio-400-g-5648-6-5/p
+maxipali,CR,pasta,Pasta (espagueti),Abarrotes,kg,Pasta Espagueti Lucema No.3 - 250 g,CRC,490.0,490.0,0.25,1960.0,4.3149,False,False,https://www.maxipali.co.cr/espagueti-lucema-bolsa-250-g-3/p
+magnit,RU,pasta,Pasta (espagueti),Abarrotes,kg,Макароны Моя цена Спагетти 400г,RUB,20.99,20.99,0.4,52.47,0.6306,True,False,https://magnit.ru/product/1000167071
+magnit,RU,pasta,Pasta (espagueti),Abarrotes,kg,Макароны Спагетти Магнит 500г в ассортименте,RUB,36.99,36.99,0.5,73.98,0.8891,False,False,https://magnit.ru/product/1000166929
+magnit,RU,pasta,Pasta (espagueti),Abarrotes,kg,Макароны Спагетти Grandis 450г,RUB,49.99,54.99,0.45,111.09,1.3351,False,False,https://magnit.ru/product/1000461977
+magnit,RU,pasta,Pasta (espagueti),Abarrotes,kg,Макароны Gusto Di Roma Spaghettini Спагетти 450г,RUB,64.99,96.99,0.45,144.42,1.7357,False,False,https://magnit.ru/product/1000299639
+magnit,RU,pasta,Pasta (espagueti),Abarrotes,kg,Макароны Makfa Спагетти №16 Группа А 450г,RUB,66.99,79.99,0.45,148.87,1.7891,False,False,https://magnit.ru/product/1000425470
+magnit,RU,pasta,Pasta (espagueti),Abarrotes,kg,Макароны Grand Di Pasta Спагетти 450г,RUB,69.99,79.99,0.45,155.53,1.8692,False,False,https://magnit.ru/product/1000425452
+maxipali,CR,avena,Avena en hojuelas,Abarrotes,kg,Avena Suli En Hojuela - 900 g,CRC,750.0,750.0,0.9,833.33,1.8346,True,False,https://www.maxipali.co.cr/avena-suli-en-hojuela-900-g-6/p
+maxipali,CR,avena,Avena en hojuelas,Abarrotes,kg,Avena Great Value En Hojuelas - 1.2 kg,CRC,1100.0,1100.0,1.2,916.67,2.018,False,False,https://www.maxipali.co.cr/avena-great-value-en-hojuelas-1-2-kg-7/p
+maxipali,CR,avena,Avena en hojuelas,Abarrotes,kg,Avena Great Value rápida cocción - 1.19 kg,CRC,2000.0,2000.0,1.19,1680.67,3.7,False,False,https://www.maxipali.co.cr/avena-great-value-quick-oats-1-19-kg-2/p
+maxipali,CR,avena,Avena en hojuelas,Abarrotes,kg,Avena Quaker molida en bolsa - 275 g,CRC,680.0,680.0,0.275,2472.73,5.4437,False,False,https://www.maxipali.co.cr/avena-quaker-molida-en-bolsa-275-g-2/p
+maxipali,CR,avena,Avena en hojuelas,Abarrotes,kg,Avena Quaker integral hojuelas - 300 g,CRC,900.0,900.0,0.3,3000.0,6.6045,False,False,https://www.maxipali.co.cr/avena-quaker-integral-hojuelas-300-g-0/p
+maxipali,CR,avena,Avena en hojuelas,Abarrotes,kg,Avena Quaker Instantánea - 300 g,CRC,1020.0,1020.0,0.3,3400.0,7.4851,False,False,https://www.maxipali.co.cr/quaker-avena-instantanea-hierro-300gr-4/p
+magnit,RU,avena,Avena en hojuelas,Abarrotes,kg,Хлопья овсяные Экстра Семейные Секреты 400г,RUB,46.99,46.99,0.4,117.47,1.4118,True,False,https://magnit.ru/product/1000142900
+magnit,RU,avena,Avena en hojuelas,Abarrotes,kg,Хлопья овсяные Русский продукт Геркулес традиционный 500г,RUB,84.99,99.99,0.5,169.98,2.0428,False,False,https://magnit.ru/product/1000150435
+magnit,RU,avena,Avena en hojuelas,Abarrotes,kg,Хлопья Ясно солнышко Овсяные №2 500г,RUB,106.99,129.99,0.5,213.98,2.5716,False,False,https://magnit.ru/product/1349400001
+magnit,RU,avena,Avena en hojuelas,Abarrotes,kg,Хлопья Ясно солнышко Овсяные №3 350г,RUB,119.99,119.99,0.35,342.83,4.1201,False,False,https://magnit.ru/product/2149400007
+maxipali,CR,cafe,Café molido,Abarrotes,kg,Café Suli Torrefacto - 200 g,CRC,900.0,900.0,0.2,4500.0,9.9068,True,False,https://www.maxipali.co.cr/cafe-suli-torrefacto-200gr/p
+maxipali,CR,cafe,Café molido,Abarrotes,kg,Café Los Gemelos molido - 200 g,CRC,940.0,940.0,0.2,4700.0,10.3471,False,False,https://www.maxipali.co.cr/cafe-los-gemelos-mezcla-molido-200-gr-4/p
+maxipali,CR,cafe,Café molido,Abarrotes,kg,Café Great Value Tostado y Molido - 1000 g,CRC,6200.0,6200.0,1.0,6200.0,13.6493,False,False,https://www.maxipali.co.cr/cafe-great-value-tostado-y-molido-1000-g/p
+maxipali,CR,cafe,Café molido,Abarrotes,kg,Café El Yodito Mezclado - 250 g,CRC,1600.0,1900.0,0.25,6400.0,14.0896,False,False,https://www.maxipali.co.cr/cafe-el-yodito-mezclado-250gr/p
+maxipali,CR,cafe,Café molido,Abarrotes,kg,Café 7Am Puro Molido - 1000 g,CRC,6420.0,6420.0,1.0,6420.0,14.1337,False,False,https://www.maxipali.co.cr/cafe-puro-am-molido-1000gr/p
+maxipali,CR,cafe,Café molido,Abarrotes,kg,Café Leyenda Molido - 1000 g,CRC,6500.0,8950.0,1.0,6500.0,14.3098,False,False,https://www.maxipali.co.cr/cafe-leyenda-molido-1000gr-4/p
+maxipali,CR,cafe,Café molido,Abarrotes,kg,Café Rey Tradicional Molido Tueste Medio - 1000 g,CRC,6500.0,6500.0,1.0,6500.0,14.3098,False,False,https://www.maxipali.co.cr/cafe-rey-puro-molido-tradicional-1000-gr-4/p
+magnit,RU,cafe,Café molido,Abarrotes,kg,Кофе молотый Barista Mio Баланс натуральный жареный 225г,RUB,279.99,439.99,0.225,1244.4,14.9553,True,False,https://magnit.ru/product/1000381437
+magnit,RU,cafe,Café molido,Abarrotes,kg,Кофе молотый натуральный Моя цена 100г в ассортименте,RUB,129.99,129.99,0.1,1299.9,15.6223,False,False,https://magnit.ru/product/1000401819
+magnit,RU,cafe,Café molido,Abarrotes,kg,Кофе молотый Черная Карта Мокка 250г,RUB,359.99,579.99,0.25,1439.96,17.3055,False,False,https://magnit.ru/product/8000130616
+magnit,RU,cafe,Café molido,Abarrotes,kg,Кофе молотый натуральный жареный Черная Карта 250г,RUB,359.99,429.99,0.25,1439.96,17.3055,False,False,https://magnit.ru/product/1000116506
+magnit,RU,cafe,Café molido,Abarrotes,kg,Кофе молотый натуральный Inspirato Momento 200г,RUB,299.99,299.99,0.2,1499.95,18.0265,False,False,https://magnit.ru/product/8000028439
+magnit,RU,cafe,Café molido,Abarrotes,kg,Кофе молотый Barista Mio Крепкий натуральный жареный 225г,RUB,349.99,439.99,0.225,1555.51,18.6942,False,False,https://magnit.ru/product/1000413459
+maxipali,CR,atun,Atún en lata,Abarrotes,kg,Atún Suli Trocitos En Aceite 6 PACK - 840 g,CRC,2690.0,3200.0,0.84,3202.38,7.0501,True,False,https://www.maxipali.co.cr/atun-suli-trocitos-en-aceite-4pk-560-gr-4/p
+maxipali,CR,atun,Atún en lata,Abarrotes,kg,Atún Suli Trocitos En Aceite - 295 g,CRC,980.0,980.0,0.295,3322.03,7.3135,False,False,https://www.maxipali.co.cr/atun-suli-trocitos-en-aceite-295-gr-4/p
+maxipali,CR,atun,Atún en lata,Abarrotes,kg,Atún Suli Trocitos En Aceite 3 Pack - 420 g,CRC,1400.0,1400.0,0.42,3333.33,7.3383,False,False,https://www.maxipali.co.cr/atun-suli-trocitos-en-aceite-3-pack-420-g-3/p
+maxipali,CR,atun,Atún en lata,Abarrotes,kg,Atún Sabemas Trocitos En Aceite - 295 g,CRC,1000.0,1000.0,0.295,3389.83,7.4627,False,False,https://www.maxipali.co.cr/atun-sabemas-trocitos-en-aceite-295-g/p
+maxipali,CR,atun,Atún en lata,Abarrotes,kg,Atun Pacifico Azul Trocitos 6p 840gr,CRC,2940.0,2940.0,0.84,3500.0,7.7053,False,False,https://www.maxipali.co.cr/atun-pacifico-azul-trocitos-6p-840gr-2/p
+maxipali,CR,atun,Atún en lata,Abarrotes,kg,Atún Pacífico Azul trocitos en aceite de soya - 420 g,CRC,1500.0,1500.0,0.42,3571.43,7.8625,False,False,https://www.maxipali.co.cr/atun-pacifico-azul-trocitos-3pack-420g-6639-6-1/p
+magnit,RU,atun,Atún en lata,Abarrotes,kg,Тунец Знак качества натуральный 250г,RUB,179.99,209.99,0.25,719.96,8.6525,True,False,https://magnit.ru/product/1000237198
+magnit,RU,atun,Atún en lata,Abarrotes,kg,Тунец рубленый натуральный Капитан вкусов 170г,RUB,199.99,239.99,0.17,1176.41,14.1382,False,False,https://magnit.ru/product/8000071264
+magnit,RU,atun,Atún en lata,Abarrotes,kg,Тунец Fortuna рубленый в собственном соку 185г,RUB,219.99,259.99,0.185,1189.14,14.2911,False,False,https://magnit.ru/product/1000285911
+magnit,RU,atun,Atún en lata,Abarrotes,kg,Тунец желтоперый натуральный филе-кусочки Магуро 170г,RUB,209.99,269.99,0.17,1235.24,14.8451,False,False,https://magnit.ru/product/1000279455
+magnit,RU,atun,Atún en lata,Abarrotes,kg,Тунец Магуро желтоперый филе-кусочки в масле 170г,RUB,239.99,269.99,0.17,1411.71,16.966,False,False,https://magnit.ru/product/1000279454
+maxipali,CR,ketchup,Salsa de tomate (ketchup),Abarrotes,kg,Salsa Tomate Ketchup Banquete Pet - 2000g,CRC,3000.0,3000.0,2.0,1500.0,3.3023,True,False,https://www.maxipali.co.cr/ketchup-banquete-2000gr/p
+maxipali,CR,ketchup,Salsa de tomate (ketchup),Abarrotes,kg,Salsa Lizano kétchup de tomate doy pack - 600 g,CRC,1300.0,1300.0,0.6,2166.67,4.7699,False,False,https://www.maxipali.co.cr/salsa-lizano-ketchup-de-tomate-doy-pack-600-g/p
+maxipali,CR,ketchup,Salsa de tomate (ketchup),Abarrotes,kg,Salsa De Tomate Banquete - 700 g,CRC,1690.0,1690.0,0.7,2414.29,5.3151,False,False,https://www.maxipali.co.cr/salsa-de-tomate-banquete-700-g-0/p
+maxipali,CR,ketchup,Salsa de tomate (ketchup),Abarrotes,kg,Salsa Kern's de Tomate Kétchup - 375 g,CRC,1050.0,1050.0,0.375,2800.0,6.1642,False,False,https://www.maxipali.co.cr/salsa-kern-s-de-tomate-ketchup-375-g/p
+maxipali,CR,ketchup,Salsa de tomate (ketchup),Abarrotes,kg,Salsa Tomate Ketchup Banquete Doypack - 385g,CRC,1170.0,1170.0,0.385,3038.96,6.6903,False,False,https://www.maxipali.co.cr/ketchup-banquete-385gr/p
+maxipali,CR,ketchup,Salsa de tomate (ketchup),Abarrotes,kg,Salsa Kern's de Tomate Kétchup Envase Plástico - 540 g,CRC,1660.0,1660.0,0.54,3074.07,6.7676,False,False,https://www.maxipali.co.cr/salsa-kern-s-de-tomate-ketchup-envase-plastico-540-g/p
+magnit,RU,ketchup,Salsa de tomate (ketchup),Abarrotes,kg,Кетчуп Томатный Pikador 300г,RUB,79.99,119.99,0.3,266.63,3.2044,True,False,https://magnit.ru/product/1000487820
+magnit,RU,ketchup,Salsa de tomate (ketchup),Abarrotes,kg,Кетчуп Mr. Ricco Томатный 300г,RUB,89.99,119.99,0.3,299.97,3.605,False,False,https://magnit.ru/product/1000077758
+magnit,RU,ketchup,Salsa de tomate (ketchup),Abarrotes,kg,Кетчуп Томатный Heinz 800г,RUB,239.99,239.99,0.8,299.99,3.6053,False,False,https://magnit.ru/product/1000472603
+magnit,RU,ketchup,Salsa de tomate (ketchup),Abarrotes,kg,Кетчуп Томатный высшей категории Слобода 300г,RUB,94.99,129.99,0.3,316.63,3.8053,False,False,https://magnit.ru/product/8000074484
+magnit,RU,ketchup,Salsa de tomate (ketchup),Abarrotes,kg,Кетчуп Томатный Heinz 550г,RUB,192.99,192.99,0.55,350.89,4.217,False,False,https://magnit.ru/product/1000424278
+magnit,RU,ketchup,Salsa de tomate (ketchup),Abarrotes,kg,Кетчуп Махеевъ Томатный 500г,RUB,179.99,179.99,0.5,359.98,4.3263,False,False,https://magnit.ru/product/1000088588
+maxipali,CR,mayonesa,Mayonesa,Abarrotes,kg,Mayonesa Great Value - 1.42 kg,CRC,3150.0,3150.0,1.42,2218.31,4.8836,True,False,https://www.maxipali.co.cr/mayonesa-great-value-1-5-kg-5/p
+maxipali,CR,mayonesa,Mayonesa,Abarrotes,kg,Mayonesa Sabemas tipo aderezo sabor natural - 400 g,CRC,1000.0,1000.0,0.4,2500.0,5.5038,False,False,https://www.maxipali.co.cr/mayonesa-sabemas-tipo-aderezo-sabor-natural-400-g-5/p
+maxipali,CR,mayonesa,Mayonesa,Abarrotes,kg,Mayonesa Hellmanns Contiene Huevos De Campo en Doypack - 880 g,CRC,2330.0,2330.0,0.88,2647.73,5.829,False,False,https://www.maxipali.co.cr/mayonesa-hellmanns-contiene-huevos-de-campo-doypack-880-g-1/p
+maxipali,CR,mayonesa,Mayonesa,Abarrotes,kg,Mayonesa McCormick - 800 g,CRC,2160.0,2160.0,0.8,2700.0,5.9441,False,False,https://www.maxipali.co.cr/mayonesa-mccormick-clasica-800-g/p
+maxipali,CR,mayonesa,Mayonesa,Abarrotes,kg,Mayonesa Sabemas Natural Doypack - 200 g,CRC,560.0,560.0,0.2,2800.0,6.1642,False,False,https://www.maxipali.co.cr/mayonesa-sabemas-natural-doypack-200-g-0/p
+maxipali,CR,mayonesa,Mayonesa,Abarrotes,kg,Mayonesa McCormick clásica Doypack - 350 g,CRC,1000.0,1000.0,0.35,2857.14,6.29,False,False,https://www.maxipali.co.cr/mayonesa-clasica-mccormick-doypack-350-g/p
+magnit,RU,mayonesa,Mayonesa,Abarrotes,kg,Майонез Master Gurme провансаль 50.5% 700мл,RUB,149.99,229.99,0.7,214.27,2.5751,True,False,https://magnit.ru/product/1000514890
+magnit,RU,mayonesa,Mayonesa,Abarrotes,kg,Майонез Слобода Провансаль 67% 750г,RUB,179.99,279.99,0.75,239.99,2.8842,False,False,https://magnit.ru/product/1728400030
+magnit,RU,mayonesa,Mayonesa,Abarrotes,kg,Майонез Ряба Провансаль 50.5% 575г,RUB,139.99,139.99,0.575,243.46,2.9259,False,False,https://magnit.ru/product/1000554514
+magnit,RU,mayonesa,Mayonesa,Abarrotes,kg,Майонез Махеевъ Провансаль 50.5% 380мл,RUB,96.99,139.99,0.38,255.24,3.0675,False,False,https://magnit.ru/product/1000077733
+magnit,RU,mayonesa,Mayonesa,Abarrotes,kg,Майонез Махеевъ Провансаль 50.5% 800г,RUB,209.99,259.99,0.8,262.49,3.1546,False,False,https://magnit.ru/product/1000022371
+magnit,RU,mayonesa,Mayonesa,Abarrotes,kg,Майонез Махеевъ провансаль 50.5% 630г,RUB,179.99,179.99,0.63,285.7,3.4335,False,False,https://magnit.ru/product/1000498096
+maxipali,CR,lentejas,Lentejas,Abarrotes,kg,Lentejas Indiana empacadas - 400 g,CRC,650.0,650.0,0.4,1625.0,3.5774,True,False,https://www.maxipali.co.cr/lentejas-indiana-400g-5847-6-6/p
+maxipali,CR,lentejas,Lentejas,Abarrotes,kg,Lentejas Tío Pelón - 400 g,CRC,660.0,660.0,0.4,1650.0,3.6325,False,False,https://www.maxipali.co.cr/lenteja-tio-pelon-400-g/p
+maxipali,CR,lentejas,Lentejas,Abarrotes,kg,Lentejas Los Producto De Mamá empacado - 400 g,CRC,680.0,680.0,0.4,1700.0,3.7426,False,False,https://www.maxipali.co.cr/lentejas-producto-mama-400gr-4/p
+magnit,RU,lentejas,Lentejas,Abarrotes,kg,Чечевица Красная колотая Premiere of Taste 450г,RUB,99.99,144.99,0.45,222.2,2.6704,True,False,https://magnit.ru/product/1000567452
+magnit,RU,lentejas,Lentejas,Abarrotes,kg,Чечевица зелёная целая Premiere of Taste 400г,RUB,98.99,139.99,0.4,247.47,2.9742,False,False,https://magnit.ru/product/1000108780
+maxipali,CR,leche,Leche entera,Lácteos y huevos,L,Leche Coronado Liquido 3% Grasa Tetra - 1000ml,CRC,860.0,860.0,1.0,860.0,1.8933,True,False,https://www.maxipali.co.cr/leche-coronado-liquido-3-grasa-tetra-1000ml/p
+maxipali,CR,leche,Leche entera,Lácteos y huevos,L,Leche Dos Pinos Pinito líquida 2 pack - 1 L,CRC,1800.0,1800.0,2.0,900.0,1.9814,False,False,https://www.maxipali.co.cr/leche-dos-pinos-pinito-liquido-2-pack-1l-2/p
+maxipali,CR,leche,Leche entera,Lácteos y huevos,L,Leche entera Sabemas - 1 L,CRC,910.0,910.0,1.0,910.0,2.0034,False,False,https://www.maxipali.co.cr/leche-sabemas-uht-entera-3-5-grasa-1000ml/p
+maxipali,CR,leche,Leche entera,Lácteos y huevos,L,Leche Dos Pinos Pinito - 1000 ml,CRC,1110.0,1110.0,1.0,1110.0,2.4437,False,False,https://www.maxipali.co.cr/leche-dos-pinos-pinito-uht-entera-1000ml-2/p
+maxipali,CR,leche,Leche entera,Lácteos y huevos,L,Leche Entera Dos Pinos UAT Larga Duración -1000 ml,CRC,1120.0,1120.0,1.0,1120.0,2.4657,False,False,https://www.maxipali.co.cr/leche-dos-pinos-entera-uht-3-grasa-1000ml-4/p
+magnit,RU,leche,Leche entera,Lácteos y huevos,L,Молоко Сернурский сырзавод пастеризованное 3.2% 900мл,RUB,79.99,103.99,0.9,88.88,1.0681,True,False,https://magnit.ru/product/1000229089
+magnit,RU,leche,Leche entera,Lácteos y huevos,L,Молоко Очень важная корова пастеризованное 3.2% 930г,RUB,86.99,119.99,0.93,93.54,1.1241,False,False,https://magnit.ru/product/1000577859
+magnit,RU,leche,Leche entera,Lácteos y huevos,L,Молоко Северная долина ультрапастеризованное 3.2% 950г,RUB,89.99,102.99,0.95,94.73,1.1384,False,False,https://magnit.ru/product/1000049786
+magnit,RU,leche,Leche entera,Lácteos y huevos,L,Молоко отборное пастеризованное Ваша корова 3.4-6% 900мл,RUB,86.99,86.99,0.9,96.66,1.1616,False,False,https://magnit.ru/product/8000068596
+magnit,RU,leche,Leche entera,Lácteos y huevos,L,Молоко Зеленодольский МК пастеризованное 3.2% 800г,RUB,82.99,82.99,0.8,103.74,1.2467,False,False,https://magnit.ru/product/1000221791
+maxipali,CR,huevos,Huevos de gallina,Lácteos y huevos,unidad,Huevo Gallina Precio Indicado Por Kilo Don Cristobal Marrón en Bolsa,CRC,1500.0,1500.0,15.873,94.5,0.208,False,False,https://www.maxipali.co.cr/huevo-gallina-grande-don-cristobal-reempaque-bolsa-2-2/p
+maxipali,CR,huevos,Huevos de gallina,Lácteos y huevos,unidad,Huevo Gallina Precio Indicado Por Kilo Don Cristobal Marrón Cartón de 15 Uds,CRC,1350.0,1350.0,15.0,90.0,0.1981,True,False,https://www.maxipali.co.cr/huevo-gallina-marca-don-cristobal-marron-15-unidades-kilo/p
+maxipali,CR,huevos,Huevos de gallina,Lácteos y huevos,unidad,Huevo Gallina Precio Indicado Por Kilo Don Cristobal Marrón Cartón de 30 Uds,CRC,2865.0,2865.0,30.0,95.5,0.2102,False,False,https://www.maxipali.co.cr/huevo-de-gallina-don-cristobal-marron-30-unidades-5/p
+magnit,RU,huevos,Huevos de gallina,Lácteos y huevos,unidad,Куриное яйцо С2 10шт в ассортименте,RUB,69.99,69.99,10.0,7.0,0.0841,True,False,https://magnit.ru/product/2047000007
+magnit,RU,huevos,Huevos de gallina,Lácteos y huevos,unidad,Куриное яйцо C1 10шт в ассортименте,RUB,85.49,85.49,10.0,8.55,0.1027,False,False,https://magnit.ru/product/3454700001
+magnit,RU,huevos,Huevos de gallina,Lácteos y huevos,unidad,Куриное яйцо СО 10шт в ассортименте,RUB,99.99,99.99,10.0,10.0,0.1202,False,False,https://magnit.ru/product/2047000014
+magnit,RU,huevos,Huevos de gallina,Lácteos y huevos,unidad,Яйцо куриное С1 Халяль Yaratelle 10шт,RUB,107.99,107.99,10.0,10.8,0.1298,False,False,https://magnit.ru/product/1000269393
+magnit,RU,huevos,Huevos de gallina,Lácteos y huevos,unidad,Яйцо куриное Yaratelle С0 10шт,RUB,119.99,119.99,10.0,12.0,0.1442,False,False,https://magnit.ru/product/1000247190
+maxipali,CR,queso,Queso mozzarella,Lácteos y huevos,kg,Queso Great Value Mozzarella Rallado Parcialmente Desnatado y Bajo en Humedad - 907 g,CRC,4900.0,4900.0,0.907,5402.43,11.8935,True,False,https://www.maxipali.co.cr/queso-great-value-mozzarella-rallado-parcialmente-desnatado-y-bajo-en-humedad-907-g-1/p
+maxipali,CR,queso,Queso mozzarella,Lácteos y huevos,kg,Queso El Latino mozzarella rebanado - 272 g,CRC,1490.0,1490.0,0.272,5477.94,12.0597,False,False,https://www.maxipali.co.cr/queso-el-latino-mozzarella-rebanado-272gr/p
+maxipali,CR,queso,Queso mozzarella,Lácteos y huevos,kg,Queso Dos pinos mozzarella rallado - 907 g,CRC,5500.0,5500.0,0.907,6063.95,13.3498,False,False,https://www.maxipali.co.cr/queso-mozzarella-rallado-dos-pinos-907gr/p
+maxipali,CR,queso,Queso mozzarella,Lácteos y huevos,kg,Queso Zarcero Mozzarella Rallado - 453g,CRC,3210.0,3210.0,0.453,7086.09,15.6001,False,False,https://www.maxipali.co.cr/queso-zarcero-mozzarella-rallado-453gr/p
+maxipali,CR,queso,Queso mozzarella,Lácteos y huevos,kg,Queso Dos Pinos Zarcero Mozzarella Rallado 227g,CRC,1750.0,1750.0,0.227,7709.25,16.9719,False,False,https://www.maxipali.co.cr/queso-zarcero-mozzarella-rallado-227gr/p
+maxipali,CR,queso,Queso mozzarella,Lácteos y huevos,kg,Queso Dos Pinos Mozzarella Rallado - 227g,CRC,1850.0,2650.0,0.227,8149.78,17.9418,False,False,https://www.maxipali.co.cr/queso-dos-pinos-mozzarella-rallado-227gr/p
+magnit,RU,queso,Queso mozzarella,Lácteos y huevos,kg,Сыр Моцарелла Савушкин Продукт SVEZA 45% вес с заливкой 250г вес сыра без заливки 100г,RUB,99.99,129.99,0.1,999.9,12.0169,True,False,https://magnit.ru/product/1000425288
+maxipali,CR,mantequilla,Mantequilla,Lácteos y huevos,kg,Mantequilla Dos Pinos Lactocrema - 115g,CRC,1180.0,1180.0,0.115,10260.87,22.5893,True,False,https://www.maxipali.co.cr/mantequilla-dos-pinos-lactocrema-barra-115gr-2/p
+maxipali,CR,mantequilla,Mantequilla,Lácteos y huevos,kg,Mantequilla Dos Pinos lactocrema barra - 460 g,CRC,4720.0,4720.0,0.46,10260.87,22.5893,False,False,https://www.maxipali.co.cr/mantequilla-dos-pinos-lactocrema-barra-460-g-0/p
+maxipali,CR,mantequilla,Mantequilla,Lácteos y huevos,kg,Mantequilla Dos Pinos Sin Sal Caja - 460 g,CRC,5510.0,5510.0,0.46,11978.26,26.3702,False,False,https://www.maxipali.co.cr/mantequilla-dos-pinos-sin-sal-caja-460-g-4/p
+maxipali,CR,mantequilla,Mantequilla,Lácteos y huevos,kg,Mantequilla Dos Pinos Barra Sin Sal - 115 g,CRC,1400.0,1400.0,0.115,12173.91,26.8009,False,False,https://www.maxipali.co.cr/mantequilla-dos-pinos-barra-sin-sal-115-g-6/p
+maxipali,CR,mantequilla,Mantequilla,Lácteos y huevos,kg,Mantequilla Dos Pinos Lactocrema - 62.5g,CRC,810.0,810.0,0.0625,12960.0,28.5315,False,False,https://www.maxipali.co.cr/mantequill-dos-pinos-lactocr-bar-62-50gr-2/p
+magnit,RU,mantequilla,Mantequilla,Lácteos y huevos,kg,Масло сливочное Магнит Крестьянское 72.5% 180г,RUB,109.89,109.89,0.18,610.5,7.337,True,False,https://magnit.ru/product/1855599920
+magnit,RU,mantequilla,Mantequilla,Lácteos y huevos,kg,Масло сливочное Магнит Традиционное 82.5% 180г,RUB,154.99,154.99,0.18,861.06,10.3482,False,False,https://magnit.ru/product/1855599922
+magnit,RU,mantequilla,Mantequilla,Lácteos y huevos,kg,Масло сливочное Домик в деревне 72.5% 180г,RUB,169.99,169.99,0.18,944.39,11.3497,False,False,https://magnit.ru/product/3181241105
+magnit,RU,mantequilla,Mantequilla,Lácteos y huevos,kg,Масло сливочное Вкусняев Крестьянское 72.5% 180г,RUB,174.99,174.99,0.18,972.17,11.6836,False,False,https://magnit.ru/product/1855599914
+magnit,RU,mantequilla,Mantequilla,Lácteos y huevos,kg,Масло сливочное Сернурский сырзавод Крестьянское 72.5% 180г,RUB,179.99,209.99,0.18,999.94,12.0174,False,False,https://magnit.ru/product/1000229269
+maxipali,CR,yogurt,Yogur,Lácteos y huevos,kg,Yogurt Dos Pinos bio naranja 6 pack - 600 ml,CRC,2810.0,2810.0,0.6,4683.33,10.3104,False,False,https://www.maxipali.co.cr/yogurt-marca-dos-pinos-bio-naranja-6-pack-600ml/p
+maxipali,CR,yogurt,Yogur,Lácteos y huevos,kg,Yogurt Coronado Fresa Y Kiwi 2 Pack - 1Lt,CRC,2250.0,2250.0,1.0,2250.0,4.9534,False,False,https://www.maxipali.co.cr/2-pack-yogurt-coronado-fresa-kiwi-2000ml/p
+maxipali,CR,yogurt,Yogur,Lácteos y huevos,kg,"Yogurt Líquido Coronado Sabor Mora, Semidescremado - 1.8 Lt",CRC,2500.0,2500.0,1.8,1388.89,3.0576,True,False,https://www.maxipali.co.cr/yogurt-coronado-mora-1800ml-2/p
+maxipali,CR,yogurt,Yogur,Lácteos y huevos,kg,"Yogurt Líquido Coronado Sabor Frutas, Semidescremado- 1Lt",CRC,1500.0,1500.0,1.0,1500.0,3.3023,False,False,https://www.maxipali.co.cr/yogurt-coronado-frutas-1000ml-2/p
+maxipali,CR,yogurt,Yogur,Lácteos y huevos,kg,Yogurt Yoplait frutal 2 pack - 2 L,CRC,3150.0,3150.0,2.0,1575.0,3.4674,False,False,https://www.maxipali.co.cr/yogurt-yoplait-2pack-2000ml/p
+maxipali,CR,yogurt,Yogur,Lácteos y huevos,kg,Yogurt Dos Pinos Deligurt In Line Fresa - 200L,CRC,700.0,700.0,200.0,3.5,0.0077,False,True,https://www.maxipali.co.cr/yogurt-dos-pinos-deligurt-in-line-fresa-200l-4/p
+maxipali,CR,yogurt,Yogur,Lácteos y huevos,kg,Yogurt Líquido Yoplait Frutas Tropicales -18Lt,CRC,3530.0,3530.0,18.0,196.11,0.4317,False,True,https://www.maxipali.co.cr/yogurt-yoplait-frutas-1800ml-4/p
+magnit,RU,yogurt,Yogur,Lácteos y huevos,kg,Йогурт Алексеевское молоко клубника 1.5% 450г,RUB,49.99,55.99,0.45,111.09,1.3351,True,False,https://magnit.ru/product/1000416697
+magnit,RU,yogurt,Yogur,Lácteos y huevos,kg,Йогурт Васькино счастье Персик-маракуйя 1.5% 450г,RUB,59.99,69.99,0.45,133.31,1.6021,False,False,https://magnit.ru/product/1000260431
+magnit,RU,yogurt,Yogur,Lácteos y huevos,kg,Йогурт Васькино счастье Лесные ягоды 1.5% 450г,RUB,59.99,69.99,0.45,133.31,1.6021,False,False,https://magnit.ru/product/1000221551
+magnit,RU,yogurt,Yogur,Lácteos y huevos,kg,Йогурт питьевой Lucky Days Клубника 1% 260г,RUB,47.99,69.99,0.26,184.58,2.2183,False,False,https://magnit.ru/product/1000519721
+magnit,RU,yogurt,Yogur,Lácteos y huevos,kg,Йогурт Lucky Days питьевой ананас 1% 260г,RUB,49.99,69.99,0.26,192.27,2.3107,False,False,https://magnit.ru/product/1000562187
+maxipali,CR,crema_acida,Natilla / crema ácida,Lácteos y huevos,kg,Natilla Zarcero 2 pack - 615 g,CRC,1300.0,1300.0,0.615,2113.82,4.6536,True,False,https://www.maxipali.co.cr/natill-zarcer-500g-115g-bol-2pack-615-gr-6/p
+maxipali,CR,crema_acida,Natilla / crema ácida,Lácteos y huevos,kg,Natilla Minina -500g,CRC,1130.0,1130.0,0.5,2260.0,4.9754,False,False,https://www.maxipali.co.cr/natilla-minina-500gr/p
+maxipali,CR,crema_acida,Natilla / crema ácida,Lácteos y huevos,kg,Natilla Zarcero Con Sal - 700g,CRC,1800.0,1800.0,0.7,2571.43,5.661,False,False,https://www.maxipali.co.cr/natilla-zarcero-con-sal-700gr-4/p
+maxipali,CR,crema_acida,Natilla / crema ácida,Lácteos y huevos,kg,Natilla Dos Pinos Zarcero con sal - 500 g,CRC,1300.0,1300.0,0.5,2600.0,5.7239,False,False,https://www.maxipali.co.cr/natilla-zarcero-con-sal-bolsa-500g-4/p
+maxipali,CR,crema_acida,Natilla / crema ácida,Lácteos y huevos,kg,Natilla Del Prado sin sal - 700 g,CRC,1850.0,1850.0,0.7,2642.86,5.8183,False,False,https://www.maxipali.co.cr/natilla-del-prado-sin-sal-700-g-3/p
+maxipali,CR,crema_acida,Natilla / crema ácida,Lácteos y huevos,kg,Natilla Del Prado Con Sal 18% Grasa - 500 g,CRC,1350.0,1350.0,0.5,2700.0,5.9441,False,False,https://www.maxipali.co.cr/natilla-del-prado-con-sal-18-grasa-500-g/p
+magnit,RU,crema_acida,Natilla / crema ácida,Lácteos y huevos,kg,Сметана Алексеевское молоко 15% 450г,RUB,92.99,92.99,0.45,206.64,2.4835,True,False,https://magnit.ru/product/1000416715
+magnit,RU,crema_acida,Natilla / crema ácida,Lácteos y huevos,kg,Сметана Алексеевское молоко 15% 250г,RUB,62.99,62.99,0.25,251.96,3.0281,False,False,https://magnit.ru/product/1000416705
+magnit,RU,crema_acida,Natilla / crema ácida,Lácteos y huevos,kg,Сметана Ижмолоко Для Всей Семьи 15% 250г,RUB,64.99,64.99,0.25,259.96,3.1242,False,False,https://magnit.ru/product/1000027119
+magnit,RU,crema_acida,Natilla / crema ácida,Lácteos y huevos,kg,Сметана Простоквашино 10% 300г,RUB,79.99,79.99,0.3,266.63,3.2044,False,False,https://magnit.ru/product/1000372784
+magnit,RU,crema_acida,Natilla / crema ácida,Lácteos y huevos,kg,Сметана Васькино счастье 15% 450г,RUB,119.99,136.99,0.45,266.64,3.2045,False,False,https://magnit.ru/product/1000209521
+maxipali,CR,pollo_pechuga,Pechuga de pollo,Carnes y embutidos,kg,"Pechuga de Pollo Entera Don Cristobal, Precio indicado por Kilo",CRC,2200.0,2200.0,1.0,2200.0,4.8433,True,False,https://www.maxipali.co.cr/pechuga-entera-pollo-kg/p
+maxipali,CR,pollo_pechuga,Pechuga de pollo,Carnes y embutidos,kg,Pechuga Don Cristóbal de pollo partida empacado - Precio indicado por kilo,CRC,1326.0,1326.0,0.6,2210.0,4.8653,False,False,https://www.maxipali.co.cr/pechuga-partida-pollo-bandeja-kg/p
+magnit,RU,pollo_pechuga,Pechuga de pollo,Carnes y embutidos,kg,Грудка цыпленка-бройлера,RUB,359.99,539.99,1.0,359.99,4.3264,True,False,https://magnit.ru/product/1000233459
+magnit,RU,pollo_pechuga,Pechuga de pollo,Carnes y embutidos,kg,Филе цыпленка-бройлера,RUB,449.99,449.99,1.0,449.99,5.408,False,False,https://magnit.ru/product/1000233462
+maxipali,CR,carne_molida,Carne molida de res,Carnes y embutidos,kg,Carne Molida Kimby Congelada 15% grasa - 454 g,CRC,1910.0,1910.0,0.454,4207.05,9.2618,True,False,https://www.maxipali.co.cr/carne-molida-kimby-congelada-15-grasa-454-g/p
+magnit,RU,carne_molida,Carne molida de res,Carnes y embutidos,kg,Фарш Родные места из говядины замороженный 500г,RUB,359.99,359.99,0.5,719.98,8.6528,True,False,https://magnit.ru/product/1000573520
+maxipali,CR,salchichas,Salchichas,Carnes y embutidos,kg,Salchicha Suli Hot Dog 24 Unidades - 1 kg,CRC,1850.0,1850.0,1.0,1850.0,4.0728,True,False,https://www.maxipali.co.cr/salchicha-suli-hot-dog-24-unidades-1-kg-2/p
+maxipali,CR,salchichas,Salchichas,Carnes y embutidos,kg,Salchicha Hot Dog Suli 18 Unidades - 750 g,CRC,1850.0,1850.0,0.75,2466.67,5.4304,False,False,https://www.maxipali.co.cr/salchicha-hot-dog-suli-18-unidades-750-g-4/p
+maxipali,CR,salchichas,Salchichas,Carnes y embutidos,kg,Salchicha Suli Hot Dog 7 Unidades - 170 g,CRC,500.0,500.0,0.17,2941.18,6.475,False,False,https://www.maxipali.co.cr/salchicha-suli-hot-dog-7-unidades-170-g-3/p
+maxipali,CR,salchichas,Salchichas,Carnes y embutidos,kg,Salchicha Delicia Hot Dog - 330 g,CRC,1180.0,1180.0,0.33,3575.76,7.872,False,False,https://www.maxipali.co.cr/salchicha-delicia-hot-dog-330-g-4/p
+maxipali,CR,salchichas,Salchichas,Carnes y embutidos,kg,Salchicha Hot Dog Don Cristobal 380G,CRC,1470.0,1470.0,0.38,3868.42,8.5163,False,False,https://www.maxipali.co.cr/salchicha-hot-dog-don-cristobal-380g-4/p
+magnit,RU,salchichas,Salchichas,Carnes y embutidos,kg,Сосиски Деревенские из мяса птицы Моя цена 300г,RUB,39.99,51.99,0.3,133.3,1.602,True,False,https://magnit.ru/product/8000156942
+magnit,RU,salchichas,Salchichas,Carnes y embutidos,kg,Сосиски Челны-Бройлер Петушок Халяль 520г,RUB,142.99,169.99,0.52,274.98,3.3047,False,False,https://magnit.ru/product/1000216114
+magnit,RU,salchichas,Salchichas,Carnes y embutidos,kg,Сосиски Сочные вареные Великолукский МК 290г,RUB,79.99,159.98,0.29,275.83,3.3149,False,False,https://magnit.ru/product/8000154580
+magnit,RU,salchichas,Salchichas,Carnes y embutidos,kg,Сосиски Папа может Супер Сытные 600г,RUB,189.99,259.99,0.6,316.65,3.8055,False,False,https://magnit.ru/product/1000574953
+magnit,RU,salchichas,Salchichas,Carnes y embutidos,kg,Сосиски Стародворье Сочинки с сочным окороком вареные 400г,RUB,129.99,239.99,0.4,324.98,3.9056,False,False,https://magnit.ru/product/1000452280
+magnit,RU,salchichas,Salchichas,Carnes y embutidos,kg,Сосиски Стародворье Венские вареные 600г,RUB,199.99,309.99,0.6,333.32,4.0058,False,False,https://magnit.ru/product/1000549787
+maxipali,CR,jamon,Jamón (rebanado),Carnes y embutidos,kg,Jamón Suli prensado - 460 g,CRC,2660.0,2660.0,0.46,5782.61,12.7304,True,False,https://www.maxipali.co.cr/jamon-suli-prensado-460-g/p
+maxipali,CR,jamon,Jamón (rebanado),Carnes y embutidos,kg,Jamón Delicia Dark Smoked - 454 g,CRC,3250.0,3250.0,0.454,7158.59,15.7597,False,False,https://www.maxipali.co.cr/jamon-delicia-dark-smoked-454-g-8/p
+maxipali,CR,jamon,Jamón (rebanado),Carnes y embutidos,kg,Jamón Great Value cocido 97% libre de grasa - 454 g,CRC,3660.0,3660.0,0.454,8061.67,17.7478,False,False,https://www.maxipali.co.cr/jamon-great-value-cocido-97-libre-de-grasa-454-g/p
+maxipali,CR,jamon,Jamón (rebanado),Carnes y embutidos,kg,Jamón Cinta Azul Cocido - 250 g,CRC,2200.0,3000.0,0.25,8800.0,19.3732,False,False,https://www.maxipali.co.cr/jamon-cinta-azul-cocido-250-g/p
+maxipali,CR,jamon,Jamón (rebanado),Carnes y embutidos,kg,Jamón Prensado Delicia con Cerdo - 227 g,CRC,2120.0,2120.0,0.227,9339.21,20.5603,False,False,https://www.maxipali.co.cr/jamon-prensado-delicia-con-cerdo-227-g/p
+maxipali,CR,jamon,Jamón (rebanado),Carnes y embutidos,kg,Jamón Prensado Don Cristobal -250g,CRC,2350.0,2350.0,0.25,9400.0,20.6941,False,False,https://www.maxipali.co.cr/jamon-don-cristobal-prensado-250gr-4/p
+magnit,RU,jamon,Jamón (rebanado),Carnes y embutidos,kg,Ветчина Вязанка Филейская Столичная 450г,RUB,179.99,279.99,0.45,399.98,4.807,True,False,https://magnit.ru/product/1000478625
+magnit,RU,jamon,Jamón (rebanado),Carnes y embutidos,kg,Ветчина Папа может Рубленая вареная 300г,RUB,149.99,269.99,0.3,499.97,6.0086,False,False,https://magnit.ru/product/1000472757
+magnit,RU,jamon,Jamón (rebanado),Carnes y embutidos,kg,Ветчина Баварская Gutmann 400г,RUB,199.99,319.99,0.4,499.98,6.0087,False,False,https://magnit.ru/product/8000117001
+magnit,RU,jamon,Jamón (rebanado),Carnes y embutidos,kg,Ветчина Алексеевская 400г,RUB,219.99,299.99,0.4,549.98,6.6096,False,False,https://magnit.ru/product/8000048093
+magnit,RU,jamon,Jamón (rebanado),Carnes y embutidos,kg,Ветчина Черкизово для тостов нарезка 100г,RUB,99.99,169.99,0.1,999.9,12.0169,False,False,https://magnit.ru/product/8000026002
+maxipali,CR,pan,Pan blanco de molde,Panadería,kg,Pan Pilolo Cuadrado Blanco - 450 g,CRC,790.0,790.0,0.45,1755.56,3.8649,True,False,https://www.maxipali.co.cr/pan-pilolo-cuadrado-blanco-450-g-4/p
+maxipali,CR,pan,Pan blanco de molde,Panadería,kg,"Pan Bimbo, Sándwich Cuadrado Blanco- 800g",CRC,2030.0,2030.0,0.8,2537.5,5.5863,False,False,https://www.maxipali.co.cr/pan-bimbo-cuadrado-blanco-sandwich-800gr-4/p
+maxipali,CR,pan,Pan blanco de molde,Panadería,kg,Pan Bimbo blanco natural - 580 g,CRC,1500.0,2050.0,0.58,2586.21,5.6935,False,False,https://www.maxipali.co.cr/pan-blanco-natural-580-gr-4/p
+maxipali,CR,pan,Pan blanco de molde,Panadería,kg,Pan cuadrado Tulipán blanco - 550 g,CRC,1540.0,1540.0,0.55,2800.0,6.1642,False,False,https://www.maxipali.co.cr/pan-cuadrado-tulipan-blanco-550-g/p
+maxipali,CR,pan,Pan blanco de molde,Panadería,kg,Pan Blanco Bimbo XG - 720 g,CRC,2030.0,2030.0,0.72,2819.44,6.207,False,False,https://www.maxipali.co.cr/pan-blanco-bimbo-sandwich-xg-720-g/p
+maxipali,CR,pan,Pan blanco de molde,Panadería,kg,Pan Blanco Bimbo mediano - 450 g,CRC,1380.0,1380.0,0.45,3066.67,6.7513,False,False,https://www.maxipali.co.cr/pan-sandwich-bimbo-pequeno-450gr-4/p
+magnit,RU,pan,Pan blanco de molde,Panadería,kg,Хлеб Моя цена пшеничный 550г,RUB,47.99,47.99,0.55,87.25,1.0486,True,False,https://magnit.ru/product/1000567696
+magnit,RU,pan,Pan blanco de molde,Panadería,kg,Хлеб Пшеничный Казанский хлебозавод №3 650г,RUB,71.99,71.99,0.65,110.75,1.331,False,False,https://magnit.ru/product/1119990312
+magnit,RU,pan,Pan blanco de molde,Panadería,kg,Батон Нарезной БКК 400г,RUB,59.99,72.99,0.4,149.97,1.8024,False,False,https://magnit.ru/product/1399900036
+magnit,RU,pan,Pan blanco de molde,Panadería,kg,Батон Нарезной Казанский хлебозавод №3 400г,RUB,69.99,69.99,0.4,174.97,2.1029,False,False,https://magnit.ru/product/3428670023
+magnit,RU,pan,Pan blanco de molde,Panadería,kg,Хлеб Тостовый оригинальный Казанский хлебозавод №3 310г,RUB,72.99,72.99,0.31,235.45,2.8297,False,False,https://magnit.ru/product/1000507229
+maxipali,CR,banano,Banano,Frutas y verduras,kg,Banano Datil Empacado Kg - 12 A 15 Unidades Por Kg. Aproximadamente,CRC,900.0,900.0,1.0,900.0,1.9814,False,False,https://www.maxipali.co.cr/banano-datil-empacado-kg-12-a-15-unidades-por-kg-aproximadamente-4/p
+maxipali,CR,banano,Banano,Frutas y verduras,kg,Banano Selección Especial Kilo - 5 a 7 unidades por kilo Aproximadamente,CRC,108.0,108.0,0.2,540.0,1.1888,False,False,https://www.maxipali.co.cr/banano-seleccion-especial-kilo-2/p
+maxipali,CR,banano,Banano,Frutas y verduras,kg,Banano Cosecha - Unidad,CRC,40.0,40.0,0.15,266.67,0.5871,True,False,https://www.maxipali.co.cr/banano-cosecha-unidad-2/p
+magnit,RU,banano,Banano,Frutas y verduras,kg,Бананы фасованные,RUB,149.99,149.99,1.0,149.99,1.8026,True,False,https://magnit.ru/product/3412090001
+magnit,RU,banano,Banano,Frutas y verduras,kg,Бананы,RUB,158.99,158.99,1.0,158.99,1.9108,False,False,https://magnit.ru/product/9072651501
+maxipali,CR,manzana,Manzana,Frutas y verduras,kg,Manzana verde Hortifruti empacada kg - 5 a 10 uds aproximadamente,CRC,1450.0,1450.0,1.0,1450.0,3.1922,False,False,https://www.maxipali.co.cr/manzana-verde-empacado-1kg-a-10-unidades-por-kg-aproximadamente-4/p
+maxipali,CR,manzana,Manzana,Frutas y verduras,kg,Manzana gala Hortifruti empacada - 1 kg,CRC,1450.0,1450.0,1.0,1450.0,3.1922,False,False,https://www.maxipali.co.cr/manzana-gala-empacado-1kg-8-a-9-unidades-por-kg-aproximadamente/p
+maxipali,CR,manzana,Manzana,Frutas y verduras,kg,Manzana Snapdragon empacada - 900 g,CRC,2190.0,2190.0,0.9,2433.33,5.357,False,False,https://www.maxipali.co.cr/manzana-snapdragon-900-gr-5/p
+maxipali,CR,manzana,Manzana,Frutas y verduras,kg,Manzana Verde - Unidad,CRC,420.0,420.0,0.2,2100.0,4.6232,False,False,https://www.maxipali.co.cr/manzana-verde-unidad-3/p
+maxipali,CR,manzana,Manzana,Frutas y verduras,kg,Manzana verde media caja - 40 Uds,CRC,11500.0,11500.0,8.0,1437.5,3.1647,True,False,https://www.maxipali.co.cr/manzana-verde-media-caja-40-uds/p
+magnit,RU,manzana,Manzana,Frutas y verduras,kg,Яблоки фасованные,RUB,79.99,79.99,1.0,79.99,0.9613,True,False,https://magnit.ru/product/1444500129
+magnit,RU,manzana,Manzana,Frutas y verduras,kg,Яблоки новый урожай,RUB,89.99,89.99,1.0,89.99,1.0815,False,False,https://magnit.ru/product/9039215501
+magnit,RU,manzana,Manzana,Frutas y verduras,kg,Яблоки Гала,RUB,139.99,139.99,1.0,139.99,1.6824,False,False,https://magnit.ru/product/8000020103
+magnit,RU,manzana,Manzana,Frutas y verduras,kg,Яблоки Гренни Смит,RUB,153.69,153.69,1.0,153.69,1.8471,False,False,https://magnit.ru/product/3414400005
+maxipali,CR,papa,Papa,Frutas y verduras,kg,Papa Mini Malla Red Kilo -33 a 35 unidades Aproximadamente.,CRC,710.0,710.0,1.0,710.0,1.5631,False,False,https://www.maxipali.co.cr/papa-mini-malla-red-kg-33-a-35-unidades-aproximadamente-4/p
+maxipali,CR,papa,Papa,Frutas y verduras,kg,Papa Empacado Malla 2 Kilos - 10 a 13 unidades Aproximadamente,CRC,1430.0,1430.0,2.0,715.0,1.5741,False,False,https://www.maxipali.co.cr/papa-empacado-malla-2kg-10-a-13-unidades-aproximadamente-4/p
+maxipali,CR,papa,Papa,Frutas y verduras,kg,Papa Blanca Nacional Kilo - 4 Unidades Por Kilo Aproximadamente,CRC,640.0,640.0,1.0,640.0,1.409,True,False,https://www.maxipali.co.cr/papa-blanca-nacional-kilo-cr-17mar25/p
+magnit,RU,papa,Papa,Frutas y verduras,kg,Картофель фасованный,RUB,32.99,32.99,1.0,32.99,0.3965,True,False,https://magnit.ru/product/1445100062
+magnit,RU,papa,Papa,Frutas y verduras,kg,Картофель,RUB,39.59,39.59,1.0,39.59,0.4758,False,False,https://magnit.ru/product/9072651210
+magnit,RU,papa,Papa,Frutas y verduras,kg,Картофель мытый 2кг,RUB,149.99,149.99,2.0,75.0,0.9013,False,False,https://magnit.ru/product/8000090135
+magnit,RU,papa,Papa,Frutas y verduras,kg,Картофель белорусский,RUB,79.99,79.99,1.0,79.99,0.9613,False,False,https://magnit.ru/product/1000453590
+maxipali,CR,tomate,Tomate,Frutas y verduras,kg,Tomate Kg - 5 A 8 Unidades Por Kg. Aproximadamente,CRC,420.0,420.0,0.25,1680.0,3.6985,True,False,https://www.maxipali.co.cr/tomate-kg-a-unidades-por-kg-aproximadamente/p
+magnit,RU,tomate,Tomate,Frutas y verduras,kg,Томаты,RUB,169.99,169.99,1.0,169.99,2.0429,True,False,https://magnit.ru/product/3412070012
+magnit,RU,tomate,Tomate,Frutas y verduras,kg,Томаты розовые,RUB,219.99,219.99,1.0,219.99,2.6439,False,False,https://magnit.ru/product/3412110002
+maxipali,CR,cebolla,Cebolla,Frutas y verduras,kg,Cebolla Kilo -5 unidades Aproximadamente,CRC,327.0,327.0,0.3,1090.0,2.3996,True,False,https://www.maxipali.co.cr/cebolla-kilo-unidades-por-kg-aproximadamente-4/p
+magnit,RU,cebolla,Cebolla,Frutas y verduras,kg,Лук репчатый,RUB,35.99,35.99,1.0,35.99,0.4325,True,False,https://magnit.ru/product/3413351102
+magnit,RU,cebolla,Cebolla,Frutas y verduras,kg,Лук репчатый,RUB,42.99,42.99,1.0,42.99,0.5167,False,False,https://magnit.ru/product/9072651204
+maxipali,CR,zanahoria,Zanahoria,Frutas y verduras,kg,Zanahoria Suelta kilo - 4 Unidades Aproximadamente,CRC,148.0,148.0,0.25,592.0,1.3033,True,False,https://www.maxipali.co.cr/zanahoria-kg-a-unidades-por-kg-aproximadamente-5/p
+magnit,RU,zanahoria,Zanahoria,Frutas y verduras,kg,Морковь,RUB,24.99,24.99,1.0,24.99,0.3003,True,False,https://magnit.ru/product/9072651201
+magnit,RU,zanahoria,Zanahoria,Frutas y verduras,kg,Морковь мытая 1кг,RUB,69.99,69.99,1.0,69.99,0.8411,False,False,https://magnit.ru/product/1445100176
+maxipali,CR,limon,Limón,Frutas y verduras,kg,Limón Hortifruti Mandarino - 8 Uds,CRC,510.0,510.0,0.8,637.5,1.4035,True,False,https://www.maxipali.co.cr/limon-mandarino-unidades-4/p
+maxipali,CR,limon,Limón,Frutas y verduras,kg,Limón Mesino 8 Unidades,CRC,670.0,670.0,0.8,837.5,1.8438,False,False,https://www.maxipali.co.cr/limon-mesino-unidades-4/p
+magnit,RU,limon,Limón,Frutas y verduras,kg,Лимоны,RUB,164.99,164.99,1.0,164.99,1.9829,True,False,https://magnit.ru/product/9072651504
+magnit,RU,limon,Limón,Frutas y verduras,kg,Лимон M Свежесть 2шт,RUB,139.99,139.99,0.2,699.95,8.412,False,False,https://magnit.ru/product/8000059289
+magnit,RU,repollo,Repollo,Frutas y verduras,kg,Капуста белокочанная,RUB,24.99,24.99,1.0,24.99,0.3003,True,False,https://magnit.ru/product/9072651205
+maxipali,CR,naranja,Naranja,Frutas y verduras,kg,Naranja Hortifruti empacada malla - 8 Uds,CRC,730.0,730.0,1.6,456.25,1.0044,True,False,https://www.maxipali.co.cr/naranja-malla-8-unidades-4/p
+maxipali,CR,naranja,Naranja,Frutas y verduras,kg,Naranja Hortifruti importada - 1.5 kg,CRC,4930.0,4930.0,1.5,3286.67,7.2356,False,False,https://www.maxipali.co.cr/naranja-importada-1-5kg-a-unidades-aproximadamente-2/p
+maxipali,CR,naranja,Naranja,Frutas y verduras,kg,Naranja Importada Unidad,CRC,550.0,550.0,0.2,2750.0,6.0541,False,False,https://www.maxipali.co.cr/naranja-importada-unidad-8238-6-6/p
+magnit,RU,naranja,Naranja,Frutas y verduras,kg,Апельсины,RUB,114.99,114.99,1.0,114.99,1.382,True,False,https://magnit.ru/product/9072651503
+maxipali,CR,agua,Agua embotellada,Bebidas,L,Agua Purificada Great Value 40 pack - 20000 ml,CRC,5900.0,5900.0,20.0,295.0,0.6494,True,False,https://www.maxipali.co.cr/agua-purificada-great-value-40-pack-20000-ml-1/p
+maxipali,CR,agua,Agua embotellada,Bebidas,L,Agua Montana 6000ml,CRC,2120.0,2120.0,6.0,353.33,0.7779,False,False,https://www.maxipali.co.cr/agua-montana-6000ml/p
+maxipali,CR,agua,Agua embotellada,Bebidas,L,Agua Purificada Great Value 15 Pack - 7.5 L,CRC,2820.0,2820.0,7.5,376.0,0.8278,False,False,https://www.maxipali.co.cr/agua-purificada-great-value-15-pack-500-ml-2/p
+maxipali,CR,agua,Agua embotellada,Bebidas,L,Agua de mantantiaL CristaL - 6 L,CRC,2960.0,2960.0,6.0,493.33,1.0861,False,False,https://www.maxipali.co.cr/agua-cristal-manantial-pet-6000ml-4/p
+maxipali,CR,agua,Agua embotellada,Bebidas,L,Agua Alpina Purificada Botella - 2000 ml,CRC,1090.0,1090.0,2.0,545.0,1.1998,False,False,https://www.maxipali.co.cr/agua-purificada-alpina-botella-2000ml-4/p
+maxipali,CR,agua,Agua embotellada,Bebidas,L,Agua Alma Dos Pinos Purificada -1000ml,CRC,600.0,600.0,1.0,600.0,1.3209,False,False,https://www.maxipali.co.cr/agua-alma-dos-pinos-purificada-1000ml/p
+magnit,RU,agua,Agua embotellada,Bebidas,L,Вода Моя цена питьевая негазированная 5л,RUB,79.99,79.99,5.0,16.0,0.1923,True,False,https://magnit.ru/product/1000381367
+magnit,RU,agua,Agua embotellada,Bebidas,L,Вода Живой ключ Артезианская негазированная 5л,RUB,95.99,95.99,5.0,19.2,0.2307,False,False,https://magnit.ru/product/1000138848
+magnit,RU,agua,Agua embotellada,Bebidas,L,Вода Раифский источник питьевая негазированная 5л,RUB,99.99,109.99,5.0,20.0,0.2403,False,False,https://magnit.ru/product/9899996085
+magnit,RU,agua,Agua embotellada,Bebidas,L,Вода Раифский источник питьевая негазированная 1.5л,RUB,35.99,35.99,1.5,23.99,0.2884,False,False,https://magnit.ru/product/9899996087
+magnit,RU,agua,Agua embotellada,Bebidas,L,Вода Волжанка питьевая негазированная 5л,RUB,125.99,125.99,5.0,25.2,0.3028,False,False,https://magnit.ru/product/1543300002
+magnit,RU,agua,Agua embotellada,Bebidas,L,Вода Живой ключ питьевая природная негазированная 1.5л,RUB,39.99,39.99,1.5,26.66,0.3204,False,False,https://magnit.ru/product/1000417286
+maxipali,CR,cola,Refresco de cola,Bebidas,L,Gaseosa Coca-Cola 2 pack - 6000 ml,CRC,3400.0,3400.0,6.0,566.67,1.2475,True,False,https://www.maxipali.co.cr/2-pk-ccza-ccso-3l-6000ml-8/p
+maxipali,CR,cola,Refresco de cola,Bebidas,L,"Refresco Gaseoso Coca Cola, Termo -2500 ml",CRC,1500.0,2000.0,2.5,600.0,1.3209,False,False,https://www.maxipali.co.cr/coca-cola-2500ml-pet-termo/p
+maxipali,CR,cola,Refresco de cola,Bebidas,L,Bebida Gaseosa Coca Cola Sabor Original - 3 L,CRC,1850.0,1850.0,3.0,616.67,1.3576,False,False,https://www.maxipali.co.cr/refresco-coca-cola-original-3000ml/p
+maxipali,CR,cola,Refresco de cola,Bebidas,L,Gaseosa Coca Cola Regular - 1.5L,CRC,1210.0,1210.0,1.5,806.67,1.7759,False,False,https://www.maxipali.co.cr/refresco-coca-cola-gaseoso-pet-1500ml/p
+maxipali,CR,cola,Refresco de cola,Bebidas,L,Refresco Gaseoso Coca Cola Original 12 Pack - 3000 ml,CRC,3270.0,3270.0,3.0,1090.0,2.3996,False,False,https://www.maxipali.co.cr/12-pack-coca-cola-original-3000ml/p
+maxipali,CR,cola,Refresco de cola,Bebidas,L,Gaseosa Coca Cola Regular - 600 ml,CRC,750.0,750.0,0.6,1250.0,2.7519,False,False,https://www.maxipali.co.cr/refresc-coca-cola-gaseosa-original-pet-600ml/p
+magnit,RU,cola,Refresco de cola,Bebidas,L,Напиток Моя цена кола 1.5л,RUB,47.99,47.99,1.5,31.99,0.3845,True,False,https://magnit.ru/product/1000175630
+magnit,RU,cola,Refresco de cola,Bebidas,L,Кола Моя цена 500мл,RUB,24.99,24.99,0.5,49.98,0.6007,False,False,https://magnit.ru/product/1000494214
+magnit,RU,cola,Refresco de cola,Bebidas,L,Напиток Cool Cola 1.5л,RUB,109.99,109.99,1.5,73.33,0.8812,False,False,https://magnit.ru/product/1000437519
+magnit,RU,cola,Refresco de cola,Bebidas,L,Напиток Черноголовка Кола 2л,RUB,149.99,169.99,2.0,75.0,0.9013,False,False,https://magnit.ru/product/1000431577
+magnit,RU,cola,Refresco de cola,Bebidas,L,Газированный напиток Кола Evervess 1.5л,RUB,126.99,169.99,1.5,84.66,1.0174,False,False,https://magnit.ru/product/1000484118
+magnit,RU,cola,Refresco de cola,Bebidas,L,Напиток Cool Cola 1л,RUB,89.99,89.99,1.0,89.99,1.0815,False,False,https://magnit.ru/product/1000457244
+maxipali,CR,jugo_naranja,Jugo de naranja,Bebidas,L,Jugo Del Valle Fresh Naranja - 3 L,CRC,1200.0,1200.0,3.0,400.0,0.8806,True,False,https://www.maxipali.co.cr/jugo-del-valle-fresh-naranja-pet-3l-4/p
+maxipali,CR,jugo_naranja,Jugo de naranja,Bebidas,L,Jugo de Naranja UHT Dos Pinos 3 Pack - 2.83 L,CRC,2500.0,2935.0,2.83,883.39,1.9448,False,False,https://www.maxipali.co.cr/3-pack-jugo-dos-pinos-naranja-1000ml/p
+maxipali,CR,jugo_naranja,Jugo de naranja,Bebidas,L,Jugo Dos Pinos Naranja 6Pack 1000Ml,CRC,5500.0,5745.0,6.0,916.67,2.018,False,False,https://www.maxipali.co.cr/jugo-dos-pinos-naranja-6pack-1000ml-3/p
+maxipali,CR,jugo_naranja,Jugo de naranja,Bebidas,L,Jugo Dos Pinos Naranja Tetra 1000Ml,CRC,1190.0,1190.0,1.0,1190.0,2.6198,False,False,https://www.maxipali.co.cr/jugo-dos-pinos-naranja-tetra-1000ml/p
+maxipali,CR,jugo_naranja,Jugo de naranja,Bebidas,L,Jugo Dos Pinos de naranja - 1.8 L,CRC,2610.0,2610.0,1.8,1450.0,3.1922,False,False,https://www.maxipali.co.cr/jugo-dos-pinos-naranja-1800ml-5/p
+maxipali,CR,jugo_naranja,Jugo de naranja,Bebidas,L,Jugo Sunfrut naranja -1000 ml,CRC,1470.0,1470.0,1.0,1470.0,3.2362,False,False,https://www.maxipali.co.cr/jugo-sunfrut-naranja-tetra-1000ml-4/p
+magnit,RU,jugo_naranja,Jugo de naranja,Bebidas,L,Нектар Сады Придонья Апельсиновый 2л,RUB,199.99,199.99,2.0,100.0,1.2017,True,False,https://magnit.ru/product/1000579476
+magnit,RU,jugo_naranja,Jugo de naranja,Bebidas,L,Нектар апельсиновый Магнит 950мл,RUB,109.99,139.99,0.95,115.78,1.3914,False,False,https://magnit.ru/product/8000090420
+magnit,RU,jugo_naranja,Jugo de naranja,Bebidas,L,Нектар Апельсиновый Premiere of Taste 1л,RUB,159.99,159.99,1.0,159.99,1.9228,False,False,https://magnit.ru/product/1000526133
+magnit,RU,jugo_naranja,Jugo de naranja,Bebidas,L,Нектар Апельсин с мякотью Любимый 970мл,RUB,159.99,179.99,0.97,164.94,1.9822,False,False,https://magnit.ru/product/1000448678
+magnit,RU,jugo_naranja,Jugo de naranja,Bebidas,L,Сок J7 апельсиновый с мякотью 970мл,RUB,259.99,289.99,0.97,268.03,3.2212,False,False,https://magnit.ru/product/9812460036
+maxipali,CR,cerveza,Cerveza,Bebidas,L,Cerveza Keler lata 24 pack - 7920 ml,CRC,12480.0,12480.0,7.92,1575.76,3.469,False,False,https://www.maxipali.co.cr/cerveza-keler-lata-330ml/p
+maxipali,CR,cerveza,Cerveza,Bebidas,L,Cerveza Holtland 6 Pack - 1980 ml,CRC,1500.0,2790.0,1.98,757.58,1.6678,True,False,https://www.maxipali.co.cr/cerveza-holtland-6pack-1980-ml-9978-6-8/p
+maxipali,CR,cerveza,Cerveza,Bebidas,L,Cerveza Cezka Lager 4% Alcohol 24 Pack - 7920 ml,CRC,8000.0,8000.0,7.92,1010.1,2.2237,False,False,https://www.maxipali.co.cr/24-pack-cerveza-cezka-lager-alcohol-7920ml/p
+maxipali,CR,cerveza,Cerveza,Bebidas,L,Cerveza Bohemia en lata 6 Pack - 2100 ml,CRC,2640.0,2640.0,2.1,1257.14,2.7676,False,False,https://www.maxipali.co.cr/6-pack-cerveza-bohemia-lata-350ml-4/p
+maxipali,CR,cerveza,Cerveza,Bebidas,L,Cerveza Cezka Lager 4.0 Alcohol 6 Pack - 1980 ml,CRC,2500.0,2500.0,1.98,1262.63,2.7797,False,False,https://www.maxipali.co.cr/6-pack-cerveza-cezka-lager-4-0-alcohol-330ml-4/p
+maxipali,CR,cerveza,Cerveza,Bebidas,L,Cerveza Sol 6 pack Lata - 2130 ml,CRC,2700.0,6078.0,2.13,1267.61,2.7906,False,False,https://www.maxipali.co.cr/sol-355ml-lt-sleek-6pk-2/p
+magnit,RU,cerveza,Cerveza,Bebidas,L,Пиво Жигулевское светлое фильтрованное пастеризованное 4.5% 1.2л,RUB,149.0,149.0,1.2,124.17,1.4922,True,False,https://magnit.ru/product/1000474355
+magnit,RU,cerveza,Cerveza,Bebidas,L,Пиво Чистопольское светлое фильтрованное пастеризованное 4.5% 1.2л,RUB,149.0,149.0,1.2,124.17,1.4922,False,False,https://magnit.ru/product/1000474354
+magnit,RU,cerveza,Cerveza,Bebidas,L,Пиво Жигулевское светлое фильтрованное пастеризованное 4% 1.2л,RUB,149.0,149.0,1.2,124.17,1.4922,False,False,https://magnit.ru/product/1000420327
+magnit,RU,cerveza,Cerveza,Bebidas,L,Пиво светлое фильтрованное Широкое Раздолье 4.5% 1.2л,RUB,149.0,149.0,1.2,124.17,1.4922,False,False,https://magnit.ru/product/8000140495
+magnit,RU,cerveza,Cerveza,Bebidas,L,Пиво Белый Медведь светлое пастеризованное 5% 1.15л,RUB,149.0,149.0,1.15,129.57,1.5571,False,False,https://magnit.ru/product/1000498343
+maxipali,CR,detergente,Detergente para ropa (polvo),Limpieza,kg,Detergente Suli En Polvo Aroma Floral - 5000 g,CRC,3850.0,3850.0,5.0,770.0,1.6952,True,False,https://www.maxipali.co.cr/detergente-suli-en-polvo-aroma-floral-5000-g-5/p
+maxipali,CR,detergente,Detergente para ropa (polvo),Limpieza,kg,Detergente Suli En Polvo Aroma Natural - 5000 g,CRC,3850.0,3850.0,5.0,770.0,1.6952,False,False,https://www.maxipali.co.cr/detergente-suli-en-polvo-aroma-natural-5000-g-8/p
+maxipali,CR,detergente,Detergente para ropa (polvo),Limpieza,kg,Detergente En Polvo Suli Detergente En Polvo Suli Natural 2500g,CRC,2000.0,2000.0,2.5,800.0,1.7612,False,False,https://www.maxipali.co.cr/detergente-en-polvo-suli-detergente-en-polvo-suli-natural-2500g-288-6-5/p
+maxipali,CR,detergente,Detergente para ropa (polvo),Limpieza,kg,Detergente Great Value En Polvo Antibacterial - 2500 g,CRC,2010.0,2010.0,2.5,804.0,1.77,False,False,https://www.maxipali.co.cr/detergente-great-value-en-polvo-antibacterial-2500-g-6/p
+maxipali,CR,detergente,Detergente para ropa (polvo),Limpieza,kg,Detergente Great Value En Polvo Aroma Primavera - 5000 g,CRC,4500.0,4500.0,5.0,900.0,1.9814,False,False,https://www.maxipali.co.cr/detergente-great-value-en-polvo-aroma-primavera-5000-g-4/p
+maxipali,CR,detergente,Detergente para ropa (polvo),Limpieza,kg,Detergente Suli En Polvo Aroma Floral - 2500 g,CRC,2340.0,2340.0,2.5,936.0,2.0606,False,False,https://www.maxipali.co.cr/detergente-suli-en-polvo-aroma-floral-2500-g-5/p
+magnit,RU,detergente,Detergente para ropa (polvo),Limpieza,kg,Стиральный порошок Моя цена автомат 1.5кг,RUB,119.99,119.99,1.5,79.99,0.9614,True,False,https://magnit.ru/product/1000313182
+magnit,RU,detergente,Detergente para ropa (polvo),Limpieza,kg,Стиральный порошок Sorti Color Цветущий лен 2.4кг,RUB,249.99,479.99,2.4,104.16,1.2518,False,False,https://magnit.ru/product/1000326001
+magnit,RU,detergente,Detergente para ropa (polvo),Limpieza,kg,Стиральный порошок Лоск Колор для цветного белья автомат 2.7кг,RUB,339.99,569.99,2.7,125.92,1.5133,False,False,https://magnit.ru/product/1000286457
+magnit,RU,detergente,Detergente para ropa (polvo),Limpieza,kg,Стиральный порошок Лоск Горное озеро для белого белья автомат 2.7кг,RUB,339.99,569.99,2.7,125.92,1.5133,False,False,https://magnit.ru/product/1000286456
+magnit,RU,detergente,Detergente para ropa (polvo),Limpieza,kg,Стиральный порошок Персил Свежесть от Вернель для белого белья автомат 3кг,RUB,449.99,608.99,3.0,150.0,1.8027,False,False,https://magnit.ru/product/2009960378
+maxipali,CR,lavaplatos,Lavaplatos líquido,Limpieza,L,Lavaplatos Great Value limón - 3.78 L,CRC,4840.0,4840.0,3.78,1280.42,2.8189,True,False,https://www.maxipali.co.cr/lavaplatos-great-value-limon-378l-6/p
+maxipali,CR,lavaplatos,Lavaplatos líquido,Limpieza,L,Lavaplatos líquido Irex frutos rojos – 700 ml,CRC,1150.0,1150.0,0.7,1642.86,3.6168,False,False,https://www.maxipali.co.cr/lavaplat-liquido-irex-frutos-rojos-700ml-6/p
+maxipali,CR,lavaplatos,Lavaplatos líquido,Limpieza,L,"Lavaplatos Líquido Axion Limón, Arrancagrasa Doy Pack - 400 ml",CRC,1000.0,1290.0,0.4,2500.0,5.5038,False,False,https://www.maxipali.co.cr/lavaplatos-liquido-axion-limon-doypack-400-ml-8/p
+maxipali,CR,lavaplatos,Lavaplatos líquido,Limpieza,L,Lavaplatos Axion Limón Líquido - 1.5 L,CRC,3820.0,3820.0,1.5,2546.67,5.6065,False,False,https://www.maxipali.co.cr/lavaplatos-liquido-axion-lavaplatos-axion-limon-doypack-1500-ml-1293-6-3/p
+maxipali,CR,lavaplatos,Lavaplatos líquido,Limpieza,L,Lavaplatos Liquido Irex Limon 700 Ml,CRC,1840.0,1840.0,0.7,2628.57,5.7868,False,False,https://www.maxipali.co.cr/lavaplatos-liquido-irex-limon-700-ml-6/p
+maxipali,CR,lavaplatos,Lavaplatos líquido,Limpieza,L,Lavaplatos Zagaz líquido de sandía - 750 ml,CRC,2030.0,2030.0,0.75,2706.67,5.9587,False,False,https://www.maxipali.co.cr/lavaplatos-zagaz-liquido-sandia-750-ml/p
+magnit,RU,lavaplatos,Lavaplatos líquido,Limpieza,L,Средство для мытья посуды Sorti Глицерин и мята 900мл,RUB,159.99,229.99,0.9,177.77,2.1364,True,False,https://magnit.ru/product/1000233911
+magnit,RU,lavaplatos,Lavaplatos líquido,Limpieza,L,Средство для мытья посуды Sorti Лимон/Алоэ/Микс 450г в ассортименте,RUB,82.99,114.99,0.45,184.42,2.2164,False,False,https://magnit.ru/product/1000233912
+magnit,RU,lavaplatos,Lavaplatos líquido,Limpieza,L,Средство для мытья посуды Сочная вишня Aos 900г,RUB,189.99,269.99,0.9,211.1,2.537,False,False,https://magnit.ru/product/8000059135
+magnit,RU,lavaplatos,Lavaplatos líquido,Limpieza,L,Гель для мытья посуды аромат диких ягод Simbl 450мл,RUB,99.99,99.99,0.45,222.2,2.6704,False,False,https://magnit.ru/product/8000089018
+magnit,RU,lavaplatos,Lavaplatos líquido,Limpieza,L,Гель для мытья посуды Aos Бальзам алое вера 900г,RUB,199.99,239.99,0.9,222.21,2.6705,False,False,https://magnit.ru/product/1000254340
+maxipali,CR,cloro,Cloro / blanqueador,Limpieza,L,Cloro Suli Galón - 3785 ml,CRC,630.0,630.0,3.785,166.45,0.3664,True,False,https://www.maxipali.co.cr/cloro-suli-galon-3785-ml-8/p
+maxipali,CR,cloro,Cloro / blanqueador,Limpieza,L,Cloro Suli Bolsa - 900 ml,CRC,270.0,270.0,0.9,300.0,0.6605,False,False,https://www.maxipali.co.cr/cloro-suli-bolsa-900-ml-1/p
+maxipali,CR,cloro,Cloro / blanqueador,Limpieza,L,Cloro Blankita Original 2 Pack - 3000ml,CRC,1090.0,1090.0,3.0,363.33,0.7999,False,False,https://www.maxipali.co.cr/2-pack-cloro-blankita-original-3000ml/p
+maxipali,CR,cloro,Cloro / blanqueador,Limpieza,L,Cloro Clorox Navidad 3785 Ml,CRC,1500.0,2040.0,3.785,396.3,0.8725,False,False,https://www.maxipali.co.cr/cloro-clorox-navidad-3785-ml-2/p
+maxipali,CR,cloro,Cloro / blanqueador,Limpieza,L,Cloro Great Value original galón -3785 ml,CRC,1580.0,1580.0,3.785,417.44,0.919,False,False,https://www.maxipali.co.cr/cloro-great-value-original-galon-3785-ml/p
+maxipali,CR,cloro,Cloro / blanqueador,Limpieza,L,Cloro Great Value original - 9.46 L,CRC,3950.0,3950.0,9.46,417.55,0.9192,False,False,https://www.maxipali.co.cr/cloro-great-value-original-9460-ml-4/p
+magnit,RU,cloro,Cloro / blanqueador,Limpieza,L,Отбеливатель Моя цена Белизна 1л,RUB,64.99,64.99,1.0,64.99,0.7811,True,False,https://magnit.ru/product/1000314145
+magnit,RU,cloro,Cloro / blanqueador,Limpieza,L,Дезинфицирующее средство Sanfor Белизна 700г,RUB,139.99,139.99,0.7,199.99,2.4034,False,False,https://magnit.ru/product/1000094319
+maxipali,CR,papel_higienico,Papel higiénico,Limpieza,unidad,Papel Higiénico Supermax 330 Hojas Dobles 24 Rollos,CRC,5000.0,5000.0,24.0,208.33,0.4586,True,False,https://www.maxipali.co.cr/papel-higienico-supermax-330-hojas-dobles-24-rollos/p
+maxipali,CR,papel_higienico,Papel higiénico,Limpieza,unidad,Papel Higiénico Supermax Doble Hoja - 12 Rollos,CRC,2500.0,4000.0,12.0,208.33,0.4586,False,False,https://www.maxipali.co.cr/sm-papel-higienico-5/p
+maxipali,CR,papel_higienico,Papel higiénico,Limpieza,unidad,Papel Higiénico Suli 800 Hojas - 4 Rollos,CRC,880.0,880.0,4.0,220.0,0.4843,False,False,https://www.maxipali.co.cr/papel-higienico-suli-800-hojas-4-rollos-1/p
+maxipali,CR,papel_higienico,Papel higiénico,Limpieza,unidad,Papel Higiénico Suli 220 Hojas Dobles - 4 Rollos,CRC,880.0,880.0,4.0,220.0,0.4843,False,False,https://www.maxipali.co.cr/papel-higienico-suli-220-hojas-dobles-4-rollos-2/p
+maxipali,CR,papel_higienico,Papel higiénico,Limpieza,unidad,Papel Higiénico Scott Cuidado Completo Triple Hoja - 40 Rollos,CRC,9150.0,9150.0,40.0,228.75,0.5036,False,False,https://www.maxipali.co.cr/ph-scott-cui-comp-40r-192h-3ply-2198gr-1/p
+maxipali,CR,papel_higienico,Papel higiénico,Limpieza,unidad,Papel Higiénico Great Value Doble Hoja Comodidad y Resistencia - 12 Rollos,CRC,3100.0,3100.0,12.0,258.33,0.5687,False,False,https://www.maxipali.co.cr/papel-higienico-great-value-2ply-12-ea-0/p
+magnit,RU,papel_higienico,Papel higiénico,Limpieza,unidad,Туалетная бумага 3 слоя Premium Perina 8шт,RUB,149.99,149.99,8.0,18.75,0.2253,True,False,https://magnit.ru/product/8000161470
+magnit,RU,papel_higienico,Papel higiénico,Limpieza,unidad,Туалетная бумага Магнит белая 2 слоя 8 рулонов,RUB,169.99,169.99,8.0,21.25,0.2554,False,False,https://magnit.ru/product/1000132304
+magnit,RU,papel_higienico,Papel higiénico,Limpieza,unidad,Туалетная бумага Магнит 2 слоя 4 рулона,RUB,86.99,86.99,4.0,21.75,0.2614,False,False,https://magnit.ru/product/1000044580
+magnit,RU,papel_higienico,Papel higiénico,Limpieza,unidad,Туалетная бумага Магнит 3 слоя 4 рулона,RUB,88.99,109.99,4.0,22.25,0.2674,False,False,https://magnit.ru/product/1000083322
+magnit,RU,papel_higienico,Papel higiénico,Limpieza,unidad,Туалетная бумага Магнит Ромашка 2 слоя 4 рулона,RUB,89.99,89.99,4.0,22.5,0.2704,False,False,https://magnit.ru/product/1000044579
+maxipali,CR,pasta_dental,Pasta dental,Higiene personal,kg,Pasta Dental Colgate Triple Acción Xtra Blancura 2 pack - 280 ml,CRC,3400.0,3400.0,0.28,12142.86,26.7325,False,False,https://www.maxipali.co.cr/pasta-dental-colgate-triple-accion-extra-blancura-280-ml/p
+maxipali,CR,pasta_dental,Pasta dental,Higiene personal,kg,Pasta Dental Colgate Luminous White Brilliant 2 Pack - 200 ml,CRC,3477.0,4090.0,0.2,17385.0,38.2731,False,False,https://www.maxipali.co.cr/crema-colgate-luminous-wht-bnt-2pk-200ml-3/p
+maxipali,CR,pasta_dental,Pasta dental,Higiene personal,kg,Pasta Dental Colgate Doble Frescura - 150 ml,CRC,1500.0,2200.0,0.15,10000.0,22.015,True,False,https://www.maxipali.co.cr/crema-dental-colgate-doble-frescura-150ml-4/p
+maxipali,CR,pasta_dental,Pasta dental,Higiene personal,kg,Pasta Dental Crest Escudo Anti-Azúcar Anticaries Con Flúor - 140 ml,CRC,1830.0,1830.0,0.14,13071.43,28.7768,False,False,https://www.maxipali.co.cr/pasta-dental-crest-escudo-antiazucar-140ml-4/p
+maxipali,CR,pasta_dental,Pasta dental,Higiene personal,kg,Pasta Dental Colgate Triple Acción Xtra Blancura -160 ml,CRC,2100.0,2100.0,0.16,13125.0,28.8947,False,False,https://www.maxipali.co.cr/pasta-dental-colgate-triple-accion-xtra-blancura-160-ml-1/p
+maxipali,CR,pasta_dental,Pasta dental,Higiene personal,kg,Pasta Dental Colgate Triple Acción -150 ml,CRC,2000.0,3040.0,0.15,13333.33,29.3534,False,False,https://www.maxipali.co.cr/crema-dental-colgate-triple-accion-150-ml/p
+magnit,RU,pasta_dental,Pasta dental,Higiene personal,kg,Зубная паста La Fresh Защита от кариеса 100г,RUB,47.99,47.99,0.1,479.9,5.7675,True,False,https://magnit.ru/product/1000451808
+magnit,RU,pasta_dental,Pasta dental,Higiene personal,kg,Зубная паста Лесной Бальзам Отбеливание с минералами 113г,RUB,99.99,139.99,0.113,884.87,10.6344,False,False,https://magnit.ru/product/1000542997
+magnit,RU,pasta_dental,Pasta dental,Higiene personal,kg,Зубная паста Colgate Тройное действие 100мл,RUB,111.99,179.99,0.1,1119.9,13.459,False,False,https://magnit.ru/product/1034350106
+magnit,RU,pasta_dental,Pasta dental,Higiene personal,kg,Зубная паста Colgate Тройное действие Экстра отбеливание 100мл,RUB,111.99,179.99,0.1,1119.9,13.459,False,False,https://magnit.ru/product/1000285866
+magnit,RU,pasta_dental,Pasta dental,Higiene personal,kg,Зубная паста Colgate Бережное отбеливание 100мл,RUB,129.99,179.99,0.1,1299.9,15.6223,False,False,https://magnit.ru/product/1115930077
+maxipali,CR,jabon,Jabón de tocador (barra),Higiene personal,kg,Jabón de Tocador Suli Aroma Frutos Rojos 4 pack - 280g,CRC,640.0,640.0,0.28,2285.71,5.032,True,False,https://www.maxipali.co.cr/jabon-suli-4pack-70g-280g-2575-6-5/p
+maxipali,CR,jabon,Jabón de tocador (barra),Higiene personal,kg,Jabón Petit cosmetico avena 4 pack - 280 g,CRC,660.0,660.0,0.28,2357.14,5.1893,False,False,https://www.maxipali.co.cr/jabon-cosmetico-petit-avena-4pk-280g/p
+maxipali,CR,jabon,Jabón de tocador (barra),Higiene personal,kg,Jabón Protex Omega3 3 Pack - 660 g,CRC,1770.0,1770.0,0.66,2681.82,5.904,False,False,https://www.maxipali.co.cr/jabon-protex-omega3-3-pack-660-g/p
+maxipali,CR,jabon,Jabón de tocador (barra),Higiene personal,kg,Jabón de Tocador Equate Barra Antibacterial Ultra Fresh 4 Pack - 440 g,CRC,1292.0,1520.0,0.44,2936.36,6.4644,False,False,https://www.maxipali.co.cr/4-pack-jabon-tocador-equate-antibacterial-ultra-fresh-440gr-4/p
+maxipali,CR,jabon,Jabón de tocador (barra),Higiene personal,kg,Jabón Equate De Tocador Surtido 4 Pack - 440 g,CRC,1380.0,1380.0,0.44,3136.36,6.9047,False,False,https://www.maxipali.co.cr/jabon-equate-de-tocador-surtido-4-pack-440-g/p
+maxipali,CR,jabon,Jabón de tocador (barra),Higiene personal,kg,"Jabón Corporal Bactex, Antibacterial Avena, 6 Pack -600 g",CRC,2080.0,2080.0,0.6,3466.67,7.6319,False,False,https://www.maxipali.co.cr/6-pack-jabon-bactex-avena-100gr-4/p
+magnit,RU,jabon,Jabón de tocador (barra),Higiene personal,kg,Мыло La Fresh антибактериальное Ультразащита/Нежность 90г в ассортименте,RUB,42.99,42.99,0.09,477.67,5.7406,True,False,https://magnit.ru/product/1000039742
+magnit,RU,jabon,Jabón de tocador (barra),Higiene personal,kg,Мыло Банное Ординарное для всей семьи 200г,RUB,99.99,99.99,0.2,499.95,6.0084,False,False,https://magnit.ru/product/1059960308
+magnit,RU,jabon,Jabón de tocador (barra),Higiene personal,kg,Мыло Рецепты чистоты Хвойное 200г,RUB,99.99,99.99,0.2,499.95,6.0084,False,False,https://magnit.ru/product/1000099716
+magnit,RU,jabon,Jabón de tocador (barra),Higiene personal,kg,Мыло Duru 1+1 Soft Sensations Крем и морские минералы 4*80г,RUB,229.99,229.99,0.32,718.72,8.6376,False,False,https://magnit.ru/product/1000040489
+magnit,RU,jabon,Jabón de tocador (barra),Higiene personal,kg,Мыло Интенсивное увлажнение Palmolive Натурэль 90г,RUB,92.99,92.99,0.09,1033.22,12.4173,False,False,https://magnit.ru/product/1000028673
+maxipali,CR,champu,Champú,Higiene personal,L,Shampoo Suli Romero -1050 ml,CRC,1320.0,1320.0,1.05,1257.14,2.7676,True,False,https://www.maxipali.co.cr/shampoo-suli-romero-1050ml/p
+maxipali,CR,champu,Champú,Higiene personal,L,Shampoo Suli Sábila - 1050 ml,CRC,1320.0,1320.0,1.05,1257.14,2.7676,False,False,https://www.maxipali.co.cr/shampoo-suli-sabila-1050-ml-5/p
+maxipali,CR,champu,Champú,Higiene personal,L,Shampoo Botanic Romero -1000ml,CRC,1650.0,1650.0,1.0,1650.0,3.6325,False,False,https://www.maxipali.co.cr/shampoo-botanic-romero-1000ml/p
+maxipali,CR,champu,Champú,Higiene personal,L,Shampoo Calypso Anticaspa 830ml,CRC,1800.0,1800.0,0.83,2168.67,4.7743,False,False,https://www.maxipali.co.cr/shampoo-calypso-anticaspa-830ml-2/p
+maxipali,CR,champu,Champú,Higiene personal,L,Shampoo Calypso Aguacate Y Sabila 830ml,CRC,2300.0,2300.0,0.83,2771.08,6.1006,False,False,https://www.maxipali.co.cr/shampoo-calypso-aguacate-y-sabila-830ml-8-7-7-7-1-1/p
+maxipali,CR,champu,Champú,Higiene personal,L,Shampoo H5 curly love con ácido hialurónico - 900 ml,CRC,2900.0,2900.0,0.9,3222.22,7.0937,False,False,https://www.maxipali.co.cr/shampoo-h5-curly-love-900ml-1/p
+magnit,RU,champu,Champú,Higiene personal,L,Шампунь для волос Шаума для всей семьи для всех типов волос 650мл,RUB,279.99,399.99,0.65,430.75,5.1768,True,False,https://magnit.ru/product/1000482459
+magnit,RU,champu,Champú,Higiene personal,L,Шампунь для волос Шаума Men Ультрасила для ежедневного применения мужской 650мл,RUB,296.99,399.99,0.65,456.91,5.4911,False,False,https://magnit.ru/product/1000482457
+magnit,RU,champu,Champú,Higiene personal,L,Шампунь для всех типов волос Сила 5 трав Чистая линия 400мл,RUB,189.99,219.99,0.4,474.98,5.7083,False,False,https://magnit.ru/product/1000184050
+magnit,RU,champu,Champú,Higiene personal,L,Шампунь BitЭкс Кашемир супер очищающий для жирных волос 500мл,RUB,239.99,239.99,0.5,479.98,5.7684,False,False,https://magnit.ru/product/1104800013
+magnit,RU,champu,Champú,Higiene personal,L,Шампунь Рецепты бабушки Агафьи Густой для тонких и ослабленных волос 350мл,RUB,169.99,189.99,0.35,485.69,5.837,False,False,https://magnit.ru/product/1000019844
+maxipali,CR,desodorante,Desodorante,Higiene personal,unidad,Desodorante Roll On H5 Female 50ml,CRC,800.0,800.0,1.0,800.0,1.7612,True,False,https://www.maxipali.co.cr/desodorante-roll-on-h5-female-50ml-8523-6-4/p
+maxipali,CR,desodorante,Desodorante,Higiene personal,unidad,Desodorante Roll On Only Men 50ml,CRC,800.0,800.0,1.0,800.0,1.7612,False,False,https://www.maxipali.co.cr/desodorante-roll-on-only-men-50ml-9381-6-0/p
+maxipali,CR,desodorante,Desodorante,Higiene personal,unidad,Desodorante Rexona Caballero V8 Rollon - 30 ml,CRC,800.0,800.0,1.0,800.0,1.7612,False,False,https://www.maxipali.co.cr/desodor-rexona-roll-on-men-v8-30-ml/p
+maxipali,CR,desodorante,Desodorante,Higiene personal,unidad,Desodorante Nivea Men Spray 3 Pack Deep Black -450ml,CRC,6980.0,6980.0,3.0,2326.67,5.1222,False,False,https://www.maxipali.co.cr/deo-nivea-spray-deep-3pk-450ml/p
+maxipali,CR,desodorante,Desodorante,Higiene personal,unidad,Desodorante Dove Spray Dermoaclarante 3 Pack -450 ml,CRC,7180.0,7180.0,3.0,2393.33,5.2689,False,False,https://www.maxipali.co.cr/deso-dove-3pack-aero-skin-calming-450ml/p
+maxipali,CR,desodorante,Desodorante,Higiene personal,unidad,Desodorante Rexona Bamboo en barra - 45 g,CRC,1950.0,1950.0,1.0,1950.0,4.2929,False,False,https://www.maxipali.co.cr/desodorante-rexona-barra-bamboo-45gr/p
+maxipali,CR,desodorante,Desodorante,Higiene personal,unidad,Desodorante Rexona Caballero Forest - 45 g,CRC,2300.0,2300.0,1.0,2300.0,5.0635,False,False,https://www.maxipali.co.cr/desodorante-marca-rexona-barra-men-forest-45gr/p
+magnit,RU,desodorante,Desodorante,Higiene personal,unidad,Дезодорант и спрей для тела мужской Фа Men Сила притяжения 150мл,RUB,199.99,269.99,1.0,199.99,2.4035,True,False,https://magnit.ru/product/1000449915
+magnit,RU,desodorante,Desodorante,Higiene personal,unidad,Антиперспирант Рексона Нежно и сочно аэрозоль 150мл,RUB,219.99,329.99,1.0,219.99,2.6439,False,False,https://magnit.ru/product/1000273180
+magnit,RU,desodorante,Desodorante,Higiene personal,unidad,Антиперспирант Рексона Свежесть душа аэрозоль 150мл,RUB,219.99,319.99,1.0,219.99,2.6439,False,False,https://magnit.ru/product/1056020301
+magnit,RU,desodorante,Desodorante,Higiene personal,unidad,Антиперспирант Рексона Ультраневидимая аэрозоль 150мл,RUB,219.99,319.99,1.0,219.99,2.6439,False,False,https://magnit.ru/product/1000495338

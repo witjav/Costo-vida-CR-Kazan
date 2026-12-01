@@ -1,0 +1,9 @@
+requests>=2.31
+pandas>=2.1
+openpyxl>=3.1
+# Opcional: navegador real para Magnit si el antifraude bloquea requests, y para MegaMarket
+playwright>=1.45
+# Notebook
+jupyter
+matplotlib>=3.8
+pytest

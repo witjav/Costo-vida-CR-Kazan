@@ -1,0 +1,91 @@
+﻿fecha,modo,id,categoria,unidad,cantidad_mes,cr_producto,ru_producto,cr_precio_unit_crc,cr_precio_unit_usd,ru_precio_unit_rub,ru_precio_unit_usd,cr_mediana_unit_usd,ru_mediana_unit_usd
+2026-10-18,actual,arroz,Abarrotes,kg,3.0,Arroz Indiana 80% Grano Entero - 1800 g,Рис Круглый Фасованный 800г,277.78,0.6115,43.61,0.5241,1.0677,1.6523
+2026-10-18,actual,frijol,Abarrotes,kg,1.5,Frijol rojo Los Productos de mamá 3 pack - 2400 g,Фасоль Моя цена белая 360г,833.33,1.8346,188.86,2.2697,2.1386,2.4034
+2026-10-18,actual,azucar,Abarrotes,kg,1.5,Azúcar Blanca Sabemas - 2000g,Сахар-песок белый 5кг,660.0,1.453,83.66,1.0054,1.5631,1.0214
+2026-10-18,actual,sal,Abarrotes,kg,0.25,Sal Molida Suli Bolsa - 500 g,Соль поваренная пищевая 1кг в ассортименте,260.0,0.5724,13.29,0.1597,1.9914,0.3784
+2026-10-18,actual,harina,Abarrotes,kg,0.5,Harina Sabemas de trigo - 2500 g,Мука Пшеничная 2кг в ассортименте,756.0,1.6643,27.5,0.3304,1.814,0.6098
+2026-10-18,actual,aceite,Abarrotes,L,1.0,Aceite de soya Ideal sin colesterol - 3000 ml,Масло подсолнечное 900мл,833.33,1.8346,122.21,1.4687,2.2015,1.7125
+2026-10-18,actual,pasta,Abarrotes,kg,1.0,Pasta Granoro Spaghetti Ristora - 500gr,Макароны Моя цена Спагетти 400г,1000.0,2.2015,52.47,0.6306,3.5958,1.5354
+2026-10-18,actual,avena,Abarrotes,kg,0.5,Avena Suli En Hojuela - 900 g,Хлопья овсяные Экстра Семейные Секреты 400г,833.33,1.8346,117.47,1.4118,4.5719,2.3072
+2026-10-18,actual,cafe,Abarrotes,kg,0.4,Café Suli Torrefacto - 200 g,Кофе молотый Barista Mio Баланс натуральный жареный 225г,4500.0,9.9068,1244.4,14.9553,14.0896,17.3055
+2026-10-18,actual,atun,Abarrotes,kg,0.5,Atún Suli Trocitos En Aceite 6 PACK - 840 g,Тунец Знак качества натуральный 250г,3202.38,7.0501,719.96,8.6525,7.4005,14.2911
+2026-10-18,actual,ketchup,Abarrotes,kg,0.25,Salsa Tomate Ketchup Banquete Pet - 2000g,Кетчуп Томатный Pikador 300г,1500.0,3.3023,266.63,3.2044,5.7396,3.7053
+2026-10-18,actual,mayonesa,Abarrotes,kg,0.25,Mayonesa Great Value - 1.42 kg,Майонез Master Gurme провансаль 50.5% 700мл,2218.31,4.8836,214.27,2.5751,5.8865,2.9967
+2026-10-18,actual,lentejas,Abarrotes,kg,0.5,Lentejas Indiana empacadas - 400 g,Чечевица Красная колотая Premiere of Taste 450г,1625.0,3.5774,222.2,2.6704,3.6325,2.8223
+2026-10-18,actual,leche,Lácteos y huevos,L,8.0,Leche Coronado Liquido 3% Grasa Tetra - 1000ml,Молоко Сернурский сырзавод пастеризованное 3.2% 900мл,860.0,1.8933,88.88,1.0681,2.0034,1.1384
+2026-10-18,actual,huevos,Lácteos y huevos,unidad,30.0,Huevo Gallina Precio Indicado Por Kilo Don Cristobal Marrón Cartón de 15 Uds,Куриное яйцо С2 10шт в ассортименте,90.0,0.1981,7.0,0.0841,0.208,0.1202
+2026-10-18,actual,queso,Lácteos y huevos,kg,0.5,Queso Great Value Mozzarella Rallado Parcialmente Desnatado y Bajo en Humedad - 907 g,Сыр Моцарелла Савушкин Продукт SVEZA 45% вес с заливкой 250г вес сыра без заливки 100г,5402.43,11.8935,999.9,12.0169,14.4749,12.0169
+2026-10-18,actual,mantequilla,Lácteos y huevos,kg,0.25,Mantequilla Dos Pinos Lactocrema - 115g,Масло сливочное Магнит Крестьянское 72.5% 180г,10260.87,22.5893,610.5,7.337,26.3702,11.3497
+2026-10-18,actual,yogurt,Lácteos y huevos,kg,1.0,"Yogurt Líquido Coronado Sabor Mora, Semidescremado - 1.8 Lt",Йогурт Алексеевское молоко клубника 1.5% 450г,1388.89,3.0576,111.09,1.3351,3.4674,1.6021
+2026-10-18,actual,crema_acida,Lácteos y huevos,kg,0.5,Natilla Zarcero 2 pack - 615 g,Сметана Алексеевское молоко 15% 450г,2113.82,4.6536,206.64,2.4835,5.6925,3.1242
+2026-10-18,actual,pollo_pechuga,Carnes y embutidos,kg,3.0,"Pechuga de Pollo Entera Don Cristobal, Precio indicado por Kilo",Грудка цыпленка-бройлера,2200.0,4.8433,359.99,4.3264,4.8543,4.8672
+2026-10-18,actual,carne_molida,Carnes y embutidos,kg,2.0,Carne Molida Kimby Congelada 15% grasa - 454 g,Фарш Родные места из говядины замороженный 500г,4207.05,9.2618,719.98,8.6528,9.2618,8.6528
+2026-10-18,actual,salchichas,Carnes y embutidos,kg,0.5,Salchicha Suli Hot Dog 24 Unidades - 1 kg,Сосиски Деревенские из мяса птицы Моя цена 300г,1850.0,4.0728,133.3,1.602,6.475,3.5602
+2026-10-18,actual,jamon,Carnes y embutidos,kg,0.5,Jamón Suli prensado - 460 g,Ветчина Вязанка Филейская Столичная 450г,5782.61,12.7304,399.98,4.807,18.5605,6.0087
+2026-10-18,actual,pan,Panadería,kg,2.0,Pan Pilolo Cuadrado Blanco - 450 g,Хлеб Моя цена пшеничный 550г,1755.56,3.8649,87.25,1.0486,5.9289,1.8024
+2026-10-18,actual,banano,Frutas y verduras,kg,3.0,Banano Cosecha - Unidad,Бананы фасованные,266.67,0.5871,149.99,1.8026,1.1888,1.8567
+2026-10-18,actual,manzana,Frutas y verduras,kg,2.0,Manzana verde media caja - 40 Uds,Яблоки фасованные,1437.5,3.1647,79.99,0.9613,3.1922,1.382
+2026-10-18,actual,papa,Frutas y verduras,kg,3.0,Papa Blanca Nacional Kilo - 4 Unidades Por Kilo Aproximadamente,Картофель фасованный,640.0,1.409,32.99,0.3965,1.5631,0.6885
+2026-10-18,actual,tomate,Frutas y verduras,kg,2.0,Tomate Kg - 5 A 8 Unidades Por Kg. Aproximadamente,Томаты,1680.0,3.6985,169.99,2.0429,3.6985,2.3434
+2026-10-18,actual,cebolla,Frutas y verduras,kg,1.0,Cebolla Kilo -5 unidades Aproximadamente,Лук репчатый,1090.0,2.3996,35.99,0.4325,2.3996,0.4746
+2026-10-18,actual,zanahoria,Frutas y verduras,kg,1.0,Zanahoria Suelta kilo - 4 Unidades Aproximadamente,Морковь,592.0,1.3033,24.99,0.3003,1.3033,0.5707
+2026-10-18,actual,limon,Frutas y verduras,kg,0.5,Limón Hortifruti Mandarino - 8 Uds,Лимоны,637.5,1.4035,164.99,1.9829,1.6236,5.1974
+2026-10-18,actual,repollo,Frutas y verduras,kg,1.0,,Капуста белокочанная,,,24.99,0.3003,,0.3003
+2026-10-18,actual,naranja,Frutas y verduras,kg,2.0,Naranja Hortifruti empacada malla - 8 Uds,Апельсины,456.25,1.0044,114.99,1.382,6.0541,1.382
+2026-10-18,actual,agua,Bebidas,L,10.0,Agua Purificada Great Value 40 pack - 20000 ml,Вода Моя цена питьевая негазированная 5л,295.0,0.6494,16.0,0.1923,0.9569,0.2643
+2026-10-18,actual,cola,Bebidas,L,4.0,Gaseosa Coca-Cola 2 pack - 6000 ml,Напиток Моя цена кола 1.5л,566.67,1.2475,31.99,0.3845,1.5667,0.8913
+2026-10-18,actual,jugo_naranja,Bebidas,L,2.0,Jugo Del Valle Fresh Naranja - 3 L,Нектар Сады Придонья Апельсиновый 2л,400.0,0.8806,100.0,1.2017,2.3189,1.9228
+2026-10-18,actual,cerveza,Bebidas,L,3.0,Cerveza Holtland 6 Pack - 1980 ml,Пиво Жигулевское светлое фильтрованное пастеризованное 4.5% 1.2л,757.58,1.6678,124.17,1.4922,2.7736,1.4922
+2026-10-18,actual,detergente,Limpieza,kg,1.0,Detergente Suli En Polvo Aroma Floral - 5000 g,Стиральный порошок Моя цена автомат 1.5кг,770.0,1.6952,79.99,0.9614,1.7656,1.5133
+2026-10-18,actual,lavaplatos,Limpieza,L,0.5,Lavaplatos Great Value limón - 3.78 L,Средство для мытья посуды Sorti Глицерин и мята 900мл,1280.42,2.8189,177.77,2.1364,5.5551,2.537
+2026-10-18,actual,cloro,Limpieza,L,1.0,Cloro Suli Galón - 3785 ml,Отбеливатель Моя цена Белизна 1л,166.45,0.3664,64.99,0.7811,0.8362,1.5922
+2026-10-18,actual,papel_higienico,Limpieza,unidad,8.0,Papel Higiénico Supermax 330 Hojas Dobles 24 Rollos,Туалетная бумага 3 слоя Premium Perina 8шт,208.33,0.4586,18.75,0.2253,0.4843,0.2614
+2026-10-18,actual,pasta_dental,Higiene personal,kg,0.15,Pasta Dental Colgate Doble Frescura - 150 ml,Зубная паста La Fresh Защита от кариеса 100г,10000.0,22.015,479.9,5.7675,28.8358,13.459
+2026-10-18,actual,jabon,Higiene personal,kg,0.3,Jabón de Tocador Suli Aroma Frutos Rojos 4 pack - 280g,Мыло La Fresh антибактериальное Ультразащита/Нежность 90г в ассортименте,2285.71,5.032,477.67,5.7406,6.1842,6.0084
+2026-10-18,actual,champu,Higiene personal,L,0.4,Shampoo Suli Romero -1050 ml,Шампунь для волос Шаума для всей семьи для всех типов волос 650мл,1257.14,2.7676,430.75,5.1768,4.2034,5.7083
+2026-10-18,actual,desodorante,Higiene personal,unidad,1.0,Desodorante Roll On H5 Female 50ml,Дезодорант и спрей для тела мужской Фа Men Сила притяжения 150мл,800.0,1.7612,199.99,2.4035,4.2929,2.6439
+2026-10-18,regular,arroz,Abarrotes,kg,3.0,Arroz Indiana 91% grano entero - 8000 g,Рис Круглый Фасованный 800г,512.5,1.1283,43.61,0.5241,1.5594,1.7725
+2026-10-18,regular,frijol,Abarrotes,kg,1.5,Frijoles Ducal negros enteros - 1820 g,Фасоль Моя цена белая 360г,879.12,1.9354,188.86,2.2697,2.516,3.509
+2026-10-18,regular,azucar,Abarrotes,kg,1.5,Azúcar Blanca Sabemas - 2000g,Сахар-песок белый 5кг,660.0,1.453,83.66,1.0054,1.5631,1.0214
+2026-10-18,regular,sal,Abarrotes,kg,0.25,Sal Molida Suli Bolsa - 500 g,Соль поваренная пищевая 1кг в ассортименте,400.0,0.8806,13.29,0.1597,2.0474,0.3784
+2026-10-18,regular,harina,Abarrotes,kg,0.5,Harina Sabemas de trigo - 2500 g,Мука Пшеничная 2кг в ассортименте,756.0,1.6643,27.5,0.3304,1.9924,0.6909
+2026-10-18,regular,aceite,Abarrotes,L,1.0,Aceite De Semillas y Vegetal Suli Aceite Suli Vegetal 3000ml,Масло подсолнечное 900мл,996.67,2.1942,122.21,1.4687,2.813,1.9228
+2026-10-18,regular,pasta,Abarrotes,kg,1.0,Pasta Suli Espagueti - 250 g,Макароны Моя цена Спагетти 400г,1000.0,2.2015,52.47,0.6306,4.2379,1.8024
+2026-10-18,regular,avena,Abarrotes,kg,0.5,Avena Suli En Hojuela - 900 g,Хлопья овсяные Экстра Семейные Секреты 400г,833.33,1.8346,117.47,1.4118,4.5719,2.7639
+2026-10-18,regular,cafe,Abarrotes,kg,0.4,Café Suli Torrefacto - 200 g,Кофе молотый натуральный Моя цена 100г в ассортименте,4500.0,9.9068,1299.9,15.6223,14.1337,22.086
+2026-10-18,regular,atun,Abarrotes,kg,0.5,Atún Suli Trocitos En Aceite - 295 g,Тунец Знак качества натуральный 250г,3322.03,7.3135,839.96,10.0947,7.584,16.966
+2026-10-18,regular,ketchup,Abarrotes,kg,0.25,Salsa Tomate Ketchup Banquete Pet - 2000g,Кетчуп Томатный Heinz 800г,1500.0,3.3023,299.99,3.6053,5.7396,4.5665
+2026-10-18,regular,mayonesa,Abarrotes,kg,0.25,Mayonesa Great Value - 1.42 kg,Майонез Ряба Провансаль 50.5% 575г,2218.31,4.8836,243.46,2.9259,5.8865,3.9272
+2026-10-18,regular,lentejas,Abarrotes,kg,0.5,Lentejas Indiana empacadas - 400 g,Чечевица Красная колотая Premiere of Taste 450г,1625.0,3.5774,322.2,3.8722,3.6325,4.0391
+2026-10-18,regular,leche,Lácteos y huevos,L,8.0,Leche Coronado Liquido 3% Grasa Tetra - 1000ml,Молоко отборное пастеризованное Ваша корова 3.4-6% 900мл,860.0,1.8933,96.66,1.1616,2.0034,1.3029
+2026-10-18,regular,huevos,Lácteos y huevos,unidad,30.0,Huevo Gallina Precio Indicado Por Kilo Don Cristobal Marrón Cartón de 15 Uds,Куриное яйцо С2 10шт в ассортименте,90.0,0.1981,7.0,0.0841,0.208,0.1202
+2026-10-18,regular,queso,Lácteos y huevos,kg,0.5,Queso Great Value Mozzarella Rallado Parcialmente Desnatado y Bajo en Humedad - 907 g,Сыр Моцарелла Савушкин Продукт SVEZA 45% вес с заливкой 250г вес сыра без заливки 100г,5402.43,11.8935,1299.9,15.6223,14.4749,15.6223
+2026-10-18,regular,mantequilla,Lácteos y huevos,kg,0.25,Mantequilla Dos Pinos Lactocrema - 115g,Масло сливочное Магнит Крестьянское 72.5% 180г,10260.87,22.5893,610.5,7.337,26.3702,11.3497
+2026-10-18,regular,yogurt,Lácteos y huevos,kg,1.0,"Yogurt Líquido Coronado Sabor Mora, Semidescremado - 1.8 Lt",Йогурт Алексеевское молоко клубника 1.5% 450г,1388.89,3.0576,124.42,1.4953,3.4674,1.8692
+2026-10-18,regular,crema_acida,Lácteos y huevos,kg,0.5,Natilla Zarcero 2 pack - 615 g,Сметана Алексеевское молоко 15% 450г,2113.82,4.6536,206.64,2.4835,5.6925,3.1242
+2026-10-18,regular,pollo_pechuga,Carnes y embutidos,kg,3.0,"Pechuga de Pollo Entera Don Cristobal, Precio indicado por Kilo",Филе цыпленка-бройлера,2200.0,4.8433,449.99,5.408,4.8543,5.9488
+2026-10-18,regular,carne_molida,Carnes y embutidos,kg,2.0,Carne Molida Kimby Congelada 15% grasa - 454 g,Фарш Родные места из говядины замороженный 500г,4207.05,9.2618,719.98,8.6528,9.2618,8.6528
+2026-10-18,regular,salchichas,Carnes y embutidos,kg,0.5,Salchicha Suli Hot Dog 24 Unidades - 1 kg,Сосиски Деревенские из мяса птицы Моя цена 300г,1850.0,4.0728,173.3,2.0827,6.475,5.7084
+2026-10-18,regular,jamon,Carnes y embutidos,kg,0.5,Jamón Suli prensado - 460 g,Ветчина Вязанка Филейская Столичная 450г,5782.61,12.7304,622.2,7.4776,19.1541,9.6141
+2026-10-18,regular,pan,Panadería,kg,2.0,Pan Pilolo Cuadrado Blanco - 450 g,Хлеб Моя цена пшеничный 550г,1755.56,3.8649,87.25,1.0486,6.1856,2.1029
+2026-10-18,regular,banano,Frutas y verduras,kg,3.0,Banano Cosecha - Unidad,Бананы фасованные,266.67,0.5871,149.99,1.8026,1.1888,1.8567
+2026-10-18,regular,manzana,Frutas y verduras,kg,2.0,Manzana verde media caja - 40 Uds,Яблоки фасованные,1437.5,3.1647,79.99,0.9613,3.1922,1.382
+2026-10-18,regular,papa,Frutas y verduras,kg,3.0,Papa Blanca Nacional Kilo - 4 Unidades Por Kilo Aproximadamente,Картофель фасованный,640.0,1.409,32.99,0.3965,1.5631,0.6885
+2026-10-18,regular,tomate,Frutas y verduras,kg,2.0,Tomate Kg - 5 A 8 Unidades Por Kg. Aproximadamente,Томаты,1680.0,3.6985,169.99,2.0429,3.6985,2.3434
+2026-10-18,regular,cebolla,Frutas y verduras,kg,1.0,Cebolla Kilo -5 unidades Aproximadamente,Лук репчатый,1090.0,2.3996,35.99,0.4325,2.3996,0.4746
+2026-10-18,regular,zanahoria,Frutas y verduras,kg,1.0,Zanahoria Suelta kilo - 4 Unidades Aproximadamente,Морковь,592.0,1.3033,24.99,0.3003,1.3033,0.5707
+2026-10-18,regular,limon,Frutas y verduras,kg,0.5,Limón Hortifruti Mandarino - 8 Uds,Лимоны,637.5,1.4035,164.99,1.9829,1.6236,5.1974
+2026-10-18,regular,repollo,Frutas y verduras,kg,1.0,,Капуста белокочанная,,,24.99,0.3003,,0.3003
+2026-10-18,regular,naranja,Frutas y verduras,kg,2.0,Naranja Hortifruti empacada malla - 8 Uds,Апельсины,456.25,1.0044,114.99,1.382,6.0541,1.382
+2026-10-18,regular,agua,Bebidas,L,10.0,Agua Purificada Great Value 40 pack - 20000 ml,Вода Моя цена питьевая негазированная 5л,295.0,0.6494,16.0,0.1923,0.9569,0.2764
+2026-10-18,regular,cola,Bebidas,L,4.0,Gaseosa Coca-Cola 2 pack - 6000 ml,Напиток Моя цена кола 1.5л,566.67,1.2475,31.99,0.3845,1.7685,0.9514
+2026-10-18,regular,jugo_naranja,Bebidas,L,2.0,Jugo Del Valle Fresh Naranja - 3 L,Нектар Сады Придонья Апельсиновый 2л,400.0,0.8806,100.0,1.2017,2.4515,1.9228
+2026-10-18,regular,cerveza,Bebidas,L,3.0,Cerveza Cezka Lager 4% Alcohol 24 Pack - 7920 ml,Пиво Жигулевское светлое фильтрованное пастеризованное 4.5% 1.2л,1010.1,2.2237,124.17,1.4922,2.9409,1.4922
+2026-10-18,regular,detergente,Limpieza,kg,1.0,Detergente Suli En Polvo Aroma Floral - 5000 g,Стиральный порошок Моя цена автомат 1.5кг,770.0,1.6952,79.99,0.9614,1.7656,2.4396
+2026-10-18,regular,lavaplatos,Limpieza,L,0.5,Lavaplatos Great Value limón - 3.78 L,Гель для мытья посуды аромат диких ягод Simbl 450мл,1280.42,2.8189,222.2,2.6704,5.6967,3.0711
+2026-10-18,regular,cloro,Limpieza,L,1.0,Cloro Suli Galón - 3785 ml,Отбеливатель Моя цена Белизна 1л,166.45,0.3664,64.99,0.7811,0.8594,1.5922
+2026-10-18,regular,papel_higienico,Limpieza,unidad,8.0,Papel Higiénico Supermax 330 Hojas Dobles 24 Rollos,Туалетная бумага 3 слоя Premium Perina 8шт,208.33,0.4586,18.75,0.2253,0.494,0.2614
+2026-10-18,regular,pasta_dental,Higiene personal,kg,0.15,Pasta Dental Colgate Triple Acción Xtra Blancura 2 pack - 280 ml,Зубная паста La Fresh Защита от кариеса 100г,12142.86,26.7325,479.9,5.7675,30.5917,21.6313
+2026-10-18,regular,jabon,Higiene personal,kg,0.3,Jabón de Tocador Suli Aroma Frutos Rojos 4 pack - 280g,Мыло La Fresh антибактериальное Ультразащита/Нежность 90г в ассортименте,2285.71,5.032,477.67,5.7406,6.4044,6.0084
+2026-10-18,regular,champu,Higiene personal,L,0.4,Shampoo Suli Romero -1050 ml,Шампунь BitЭкс Кашемир супер очищающий для жирных волос 500мл,1257.14,2.7676,479.98,5.7684,4.2034,6.6096
+2026-10-18,regular,desodorante,Higiene personal,unidad,1.0,Desodorante Roll On H5 Female 50ml,Дезодорант и спрей для тела мужской Фа Men Сила притяжения 150мл,800.0,1.7612,269.99,3.2448,4.2929,3.8457

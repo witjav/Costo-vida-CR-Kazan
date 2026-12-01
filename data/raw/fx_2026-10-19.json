@@ -1,0 +1,8 @@
+{
+  "base": "USD",
+  "fetched_at": "2026-10-19T00:05:00Z",
+  "source": "https://open.er-api.com/v6/latest/USD",
+  "source_updated": "Mon, 19 Oct 2026 00:02:32 +0000",
+  "rates": {"CRC": 454.235017, "RUB": 83.208148},
+  "cross_check": {"RUB_cbr": 83.6177, "cbr_date": "2026-10-17", "cbr_source": "https://www.cbr-xml-daily.ru/daily_json.js"}
+}
