@@ -1,6 +1,6 @@
 # Costo de vida: Costa Rica vs Kazán (Rusia)
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/TU_USUARIO/costo-vida-cr-kazan/blob/main/notebooks/colab_costo_vida.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/witjav/costo-vida-cr-kazan/blob/main/notebooks/colab_costo_vida.ipynb)
 
 **Español** · [English](README.en.md) · [Русский](README.ru.md)
 
@@ -30,14 +30,14 @@ Cada lunes, GitHub Actions ejecuta `python main.py update`: descarga los precios
 valida los datos, agrega una fila al **historial** (`data/history/`) y regenera el **panel** (`docs/`).
 El resultado se publica solo, sin tocar nada.
 
-**Panel:** `https://TU_USUARIO.github.io/costo-vida-cr-kazan/` (trilingüe: ES / EN / RU)
+**Panel:** `https://witjav.github.io/costo-vida-cr-kazan/` (trilingüe: ES / EN / RU)
 
 ![Costo mensual de la canasta](docs/img/canasta_es.svg)
 ![Costo por categoría](docs/img/categorias_es.svg)
 
 ### Puesta en marcha (una sola vez)
 
-1. Sube el proyecto a GitHub y reemplaza `TU_USUARIO` en los README.
+1. Sube el proyecto a GitHub y reemplaza `witjav` en los README.
 2. **Settings → Pages →** *Deploy from a branch* → rama `main`, carpeta `/docs`.
 3. **Settings → Actions → General → Workflow permissions →** *Read and write permissions*.
 4. **Actions → update-data → Run workflow** para la primera corrida; después sigue solo cada lunes.
